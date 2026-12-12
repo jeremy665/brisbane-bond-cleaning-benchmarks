@@ -1,0 +1,9 @@
+site_name: Brisbane Bond Cleaning & QLD RTA Form 14a Standards (2026)
+site_url: https://brisbane-bond-cleaning-standards.readthedocs.io/en/latest/
+site_description: Open 2026 reference data for Brisbane end-of-lease bond cleaning pricing, regional suburb standards, and Queensland RTA Form 14a compliance.
+repo_url: https://github.com/jeremy665/brisbane-bond-cleaning-benchmarks
+theme:
+  name: readthedocs
+nav:
+  - Overview & Benchmarks: index.md
+  - Regional, Carpet & Oven Standards: brisbane-carpet-oven-handover-standards.md

@@ -1,9 +1,12 @@
 site_name: Brisbane Bond Cleaning & QLD RTA Form 14a Standards (2026)
 site_url: https://brisbane-bond-cleaning-standards.readthedocs.io/en/latest/
+site_description: Open 2026 benchmarks for Brisbane bond cleaning prices, Queensland RTA Form 14a checklists, and regional handover standards.
+repo_url: https://github.com/jeremy665/brisbane-bond-cleaning-benchmarks
 docs_dir: rtd-docs
 theme:
   name: readthedocs
 nav:
   - Overview: index.md
-  - 2026 Brisbane Pricing Model: brisbane-bond-cleaning-prices-2026.md
-  - QLD RTA Form 14a Checklist: qld-rta-form-14a-checklist.md
+  - 2026 Brisbane Bond Cleaning Prices: brisbane-bond-cleaning-prices-2026.md
+  - QLD RTA Form 14a Exit Checklist: qld-rta-form-14a-checklist.md
+  - Regional, Carpet & Oven Standards: brisbane-carpet-oven-handover-standards.md

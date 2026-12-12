@@ -20,7 +20,7 @@ Open technical reference for Queensland end-of-lease cleaning scopes, realistic 
 - [2026 Brisbane Bond Cleaning Price Benchmarks (GitHub Pages)](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/brisbane-bond-cleaning-prices-2026.html)
 - [Queensland RTA Form 14a Exit Checklist Guide (GitHub Pages)](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/qld-rta-form-14a-exit-checklist-guide.html)
 - [Brisbane RTA Bond Standards Reference (Surge)](https://brisbane-rta-bond-standards.surge.sh/)
-- [Brisbane Regional and Suburb Bond Cleaning Guide (GitBook)](https://brisbane-bond-cleaning-guides.gitbook.io/brisbane-bond-cleaning-guides-docs/brisbane-suburbs-bond-cleaning-guide)
+- [Brisbane Regional and Suburb Bond Cleaning Guide (GitBook)](https://brisbane-bond-cleaning-guides.gitbook.io/brisbane-bond-cleaning-guides/brisbane-suburbs-bond-cleaning-guide)
 - [How QLD RTA Form 14a Exit Inspections Work in Brisbane (Mataroa)](https://brisbanebondnotes.mataroa.blog/blog/how-queensland-rta-form-14a-exit-inspections-work-in-brisbane-avoiding-the-top-8-bond-deductions/)
 - [2026 Brisbane Bond Cleaning Pricing Reference (Text.is)](https://text.is/brisbane-bond-cleaning-2026)
 - [Queensland RTA Form 14a Guide (Graph.org)](https://graph.org/Queensland-RTA-Form-14a-Bond-Cleaning-Guide-for-Brisbane-Tenants-2026-12-12)

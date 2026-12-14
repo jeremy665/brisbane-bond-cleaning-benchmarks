@@ -1,6 +1,6 @@
 # Queensland RTA Form 14a Exit Inspection Checklist
 
-Every Queensland exit clean is graded against the signed Entry Condition Report (Form 14a), allowing for fair wear and tear.
+Every Queensland exit clean is recorded on Exit Condition Report (Form 14a) and compared against the signed Entry Condition Report (Form 1a), allowing for fair wear and tear.
 
 ## Top Six Inspection Failure Points in Brisbane
 

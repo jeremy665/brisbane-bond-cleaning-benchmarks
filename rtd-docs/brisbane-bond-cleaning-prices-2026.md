@@ -4,11 +4,11 @@ Realistic GST-inclusive AUD ranges for vacant unfurnished Brisbane rentals in av
 
 | Property Size | Typical 2026 AUD Band | Cleaner Hours |
 |---|---|---|
-| Studio / 1 Bed, 1 Bath | $310 - $380 | 4.5 - 6 hrs |
-| 2 Bed, 1-2 Bath Unit | $390 - $530 | 6 - 8.5 hrs |
-| 3 Bed, 2 Bath House | $580 - $730 | 9.5 - 12.5 hrs |
-| 4 Bed, 2 Bath House | $720 - $890 | 11.5 - 15 hrs |
-| 5+ Bed / Double Storey | $860 - $1,120 | 14 - 18.5 hrs |
+| Studio / 1 Bed, 1 Bath Unit | $310 - $380 | 4.5 - 6 hrs |
+| 2 Bed, 1-2 Bath Unit | $390 - $555 | 6 - 9.5 hrs |
+| 3 Bed, 2 Bath House | $610 - $765 | 10.5 - 13.5 hrs |
+| 4 Bed, 2 Bath House | $730 - $915 | 12.5 - 16 hrs |
+| 5+ Bed, 2 Bath Double-Storey House | $930 - $1,185 | 16.5 - 21 hrs |
 
 ## Optional Add-Ons
 

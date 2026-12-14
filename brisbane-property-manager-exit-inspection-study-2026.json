@@ -2,74 +2,74 @@
   "studyTitle": "2026 Brisbane Property Manager Exit Inspection & Bond Deduction Study",
   "auditedAt": "2026-12-14T03:48:39.564Z",
   "candidatesChecked": 47,
-  "includedAgencies": 44,
-  "excludedCount": 3,
+  "includedAgencies": 42,
+  "excludedCount": 5,
   "totals": {
     "citesForm14a": 7,
-    "citesForm14aPct": 16,
-    "citesRta": 20,
+    "citesForm14aPct": 17,
+    "citesRta": 19,
     "citesRtaPct": 45,
-    "genericChecklistWithoutForm14a": 37,
-    "genericChecklistWithoutForm14aPct": 84,
-    "carpetMentioned": 28,
+    "genericChecklistWithoutForm14a": 35,
+    "genericChecklistWithoutForm14aPct": 83,
+    "carpetMentioned": 27,
     "carpetMentionedPct": 64,
     "carpetBlanketAllLeases": 8,
-    "carpetBlanketAllLeasesPct": 18,
-    "carpetConditionalOnly": 11,
-    "carpetConditionalOnlyPct": 25,
+    "carpetBlanketAllLeasesPct": 19,
+    "carpetConditionalOnly": 10,
+    "carpetConditionalOnlyPct": 24,
     "carpetRecommendedAmbiguous": 9,
-    "carpetRecommendedAmbiguousPct": 20,
-    "carpetBlanketShareOfCarpetMentionersPct": 29,
+    "carpetRecommendedAmbiguousPct": 21,
+    "carpetBlanketShareOfCarpetMentionersPct": 30,
     "requiresPestFleaCert": 23,
-    "requiresPestFleaCertPct": 52,
+    "requiresPestFleaCertPct": 55,
     "discloses3DayRule": 8,
-    "discloses3DayRulePct": 18,
-    "omits3DayRule": 36,
-    "omits3DayRulePct": 82,
-    "mentionsBondForm4": 5,
-    "mentionsBondForm4Pct": 11,
-    "promotesPreferredCleaner": 10,
-    "promotesPreferredCleanerPct": 23,
+    "discloses3DayRulePct": 19,
+    "omits3DayRule": 34,
+    "omits3DayRulePct": 81,
+    "mentionsBondForm4": 4,
+    "mentionsBondForm4Pct": 10,
+    "promotesPreferredCleaner": 8,
+    "promotesPreferredCleanerPct": 19,
     "notesOpenTenantChoice": 4,
-    "notesOpenTenantChoicePct": 9,
+    "notesOpenTenantChoicePct": 10,
     "requiresUtilitiesOn": 1,
     "requiresUtilitiesOnPct": 2,
-    "mentionsFairWear": 24,
+    "mentionsFairWear": 23,
     "mentionsFairWearPct": 55,
-    "pdfChecklistsCount": 22,
+    "pdfChecklistsCount": 21,
     "pdfChecklistsPct": 50,
     "failPoints": {
       "ceilingFans": {
-        "count": 18,
-        "pct": 41
+        "count": 17,
+        "pct": 40
       },
       "acFilters": {
-        "count": 13,
-        "pct": 30
+        "count": 12,
+        "pct": 29
       },
       "rangehoodFilters": {
-        "count": 23,
+        "count": 22,
         "pct": 52
       },
       "windowTracks": {
         "count": 17,
-        "pct": 39
+        "pct": 40
       },
       "venetianBlinds": {
-        "count": 21,
+        "count": 20,
         "pct": 48
       },
       "garageOilCobwebs": {
-        "count": 22,
+        "count": 21,
         "pct": 50
       },
       "binWash": {
-        "count": 14,
-        "pct": 32
+        "count": 13,
+        "pct": 31
       },
       "wallSugarSoap": {
-        "count": 8,
-        "pct": 18
+        "count": 7,
+        "pct": 17
       }
     }
   },
@@ -116,22 +116,22 @@
     },
     {
       "segment": "Brisbane Independent PM Agencies",
-      "audited": 27,
+      "audited": 25,
       "citesForm14a": 4,
-      "citesForm14aPct": 15,
-      "carpetMentioned": 16,
-      "carpetMentionedPct": 59,
+      "citesForm14aPct": 16,
+      "carpetMentioned": 15,
+      "carpetMentionedPct": 60,
       "carpetBlanketAllLeases": 5,
-      "carpetBlanketAllLeasesPct": 19,
-      "carpetConditionalOnly": 7,
-      "carpetConditionalOnlyPct": 26,
+      "carpetBlanketAllLeasesPct": 20,
+      "carpetConditionalOnly": 6,
+      "carpetConditionalOnlyPct": 24,
       "requiresPestFleaCert": 13,
-      "requiresPestFleaCertPct": 48,
+      "requiresPestFleaCertPct": 52,
       "discloses3DayRule": 3,
-      "discloses3DayRulePct": 11,
-      "promotesPreferredCleaner": 6,
-      "promotesPreferredCleanerPct": 22,
-      "mentionsFairWear": 13,
+      "discloses3DayRulePct": 12,
+      "promotesPreferredCleaner": 4,
+      "promotesPreferredCleanerPct": 16,
+      "mentionsFairWear": 12,
       "mentionsFairWearPct": 48
     }
   ],
@@ -2433,86 +2433,14 @@
       "threeDaySnippet": null,
       "mentionsBondForm4": false,
       "form4Snippet": null,
-      "promotesPreferredCleaner": true,
-      "preferredCleanerSnippet": "of cases, that's not why most property managers maintain a list of preferred cleaners. Usually it's much less exciting: we've used them before, we know the standard",
-      "notesOpenTenantChoice": false,
-      "openChoiceSnippet": null,
-      "requiresUtilitiesOn": false,
-      "utilitiesSnippet": null,
-      "mentionsFairWear": true,
-      "fairWearSnippet": "le, in the same condition it was in at the start, excluding fair wear and tear. The RTA's guidance on cleaning when vacating also makes it clear that tenants"
-    },
-    {
-      "domain": "championsinrealestate.com.au",
-      "name": "Champions In Real Estate",
-      "segment": "Brisbane Independent PM Agencies",
-      "area": "Brisbane South & Logan",
-      "included": true,
-      "sourceUrls": [
-        "https://www.rta.qld.gov.au/forms-resources/forms/forms-for-general-tenancies/notice-of-intention-to-leave-form-13"
-      ],
-      "sourceKinds": [
-        "html"
-      ],
-      "wordCount": 1097,
-      "checklistSignalCount": 3,
-      "citesForm14a": false,
-      "form14aSnippet": null,
-      "citesRta": true,
-      "rtaSnippet": "Notice of intention to leave (Form 13) | Residential Tenancies Authority Skip to main content Languages English Tiếng Việt español عربى ਪੰਜਾਬੀ 日本語 简体中文",
-      "citesExitReport": false,
-      "carpetMode": "not_mentioned",
-      "carpetMentioned": false,
-      "carpetSnippet": null,
-      "requiresPestFleaCert": false,
-      "pestFleaSnippet": null,
-      "failPoints": {
-        "ceilingFans": {
-          "hit": false,
-          "snippet": null
-        },
-        "acFilters": {
-          "hit": false,
-          "snippet": null
-        },
-        "rangehoodFilters": {
-          "hit": false,
-          "snippet": null
-        },
-        "windowTracks": {
-          "hit": false,
-          "snippet": null
-        },
-        "venetianBlinds": {
-          "hit": false,
-          "snippet": null
-        },
-        "garageOilCobwebs": {
-          "hit": false,
-          "snippet": null
-        },
-        "binWash": {
-          "hit": false,
-          "snippet": null
-        },
-        "wallSugarSoap": {
-          "hit": false,
-          "snippet": null
-        }
-      },
-      "failPointCount": 0,
-      "discloses3DayRule": false,
-      "threeDaySnippet": null,
-      "mentionsBondForm4": true,
-      "form4Snippet": "español عربى ਪੰਜਾਬੀ 日本語 简体中文 繁體中文 한국어 Secondary navigation RTA Web Services Compliance & enforcement Disputes About us News Contact Residential Tenancies A",
       "promotesPreferredCleaner": false,
       "preferredCleanerSnippet": null,
       "notesOpenTenantChoice": false,
       "openChoiceSnippet": null,
       "requiresUtilitiesOn": false,
       "utilitiesSnippet": null,
-      "mentionsFairWear": false,
-      "fairWearSnippet": null
+      "mentionsFairWear": true,
+      "fairWearSnippet": "le, in the same condition it was in at the start, excluding fair wear and tear. The RTA's guidance on cleaning when vacating also makes it clear that tenants"
     },
     {
       "domain": "leottaco.au",
@@ -3163,78 +3091,6 @@
       "fairWearSnippet": "ck to the way it was at the start of the tenancy except for fair wear and tear. TIPS TO OBTAIN A FULL BOND REFUND Refer to the Entry Condition Report provided"
     },
     {
-      "domain": "lazogas.com.au",
-      "name": "Lazogas Property QLD",
-      "segment": "Brisbane Independent PM Agencies",
-      "area": "Greater Brisbane & SEQ",
-      "included": true,
-      "sourceUrls": [
-        "https://www.lazogas.com.au/CMSPages/GetFile.aspx?guid=b98fbc85-c0a2-4c2b-a204-c20a72c17864"
-      ],
-      "sourceKinds": [
-        "pdf"
-      ],
-      "wordCount": 730,
-      "checklistSignalCount": 10,
-      "citesForm14a": false,
-      "form14aSnippet": null,
-      "citesRta": false,
-      "rtaSnippet": null,
-      "citesExitReport": false,
-      "carpetMode": "conditional_pet_or_lease",
-      "carpetMentioned": true,
-      "carpetSnippet": "Carpets to be thoroughly vacuumed and professionally steam cleaned as per your Lease Agreement.",
-      "requiresPestFleaCert": false,
-      "pestFleaSnippet": null,
-      "failPoints": {
-        "ceilingFans": {
-          "hit": true,
-          "snippet": "ors and skirting boards to be washed and dust free. 13. All ceiling fans throughout to be cleaned and dust free (if applicable). 14. Air conditioners an"
-        },
-        "acFilters": {
-          "hit": true,
-          "snippet": "throughout to be cleaned and dust free (if applicable). 14. Air conditioners and filters to be cleaned and dust free (if applicable). 15. All lights fittings to be cleaned and free from insec"
-        },
-        "rangehoodFilters": {
-          "hit": true,
-          "snippet": "n racks, trays and inserts, oven bottom, roof and walls. 5. Rangehood to be cleaned/de-greased including the filters, ensuring free of grease and oil. Inside components also require cleaning. Spl"
-        },
-        "windowTracks": {
-          "hit": false,
-          "snippet": null
-        },
-        "venetianBlinds": {
-          "hit": true,
-          "snippet": "t, including wardrobe door mirrors (if applicable). 17. All blinds, curtains and venetians to be cleaned, washed or dry cleaned according to fabri"
-        },
-        "garageOilCobwebs": {
-          "hit": true,
-          "snippet": "l cooking appliances must be thoroughly cleaned and free of oil stains, grease and dirt. Particular attention to the oven and stove - ensure you go ov"
-        },
-        "binWash": {
-          "hit": true,
-          "snippet": "be removed from outside eaves, awning and ceilings. 29. All garbage bins to be emptied and washed clean. 30. All lawns and gardens must be mowed and edges trimmed 2-3 days before vaca"
-        },
-        "wallSugarSoap": {
-          "hit": true,
-          "snippet": "undry cupboards to be cleaned thoroughly inside and out. 8. Walls - clean off any dirty, scuff marks, fingerprint marks, food splatter marks with sugar soap or similar product. 9."
-        }
-      },
-      "failPointCount": 7,
-      "discloses3DayRule": false,
-      "threeDaySnippet": null,
-      "mentionsBondForm4": false,
-      "form4Snippet": null,
-      "promotesPreferredCleaner": true,
-      "preferredCleanerSnippet": "all tenant/s registered with the RTBA. 32. Please note our recommended cleaner is Justin from Monash Cleaning Services 0423 520 523 and Chun from Carefully Cl",
-      "notesOpenTenantChoice": false,
-      "openChoiceSnippet": null,
-      "requiresUtilitiesOn": false,
-      "utilitiesSnippet": null,
-      "mentionsFairWear": true,
-      "fairWearSnippet": "same condition or better when the lease commenced. Obvious fair wear and tear is excepted and considered at the end of the lease."
-    },
-    {
       "domain": "commonsenseproperty.com.au",
       "name": "Common Sense Property",
       "segment": "Brisbane Independent PM Agencies",
@@ -3322,6 +3178,20 @@
       "domain": "aspley.ljhooker.com.au",
       "name": "LJ Hooker Aspley & Chermside",
       "reason": "duplicate of raywhitesunnybank.com.au (88% identical REIQ/franchise template)"
+    },
+    {
+      "domain": "championsinrealestate.com.au",
+      "name": "Champions In Real Estate",
+      "segment": "Brisbane Independent PM Agencies",
+      "reason": "Excluded on QA audit: linked URL resolved to QLD RTA government Form 13 page rather than an agency vacate checklist"
+    },
+    {
+      "domain": "lazogas.com.au",
+      "name": "Lazogas Property QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "reason": "Excluded on QA audit: Victorian property management checklist citing Victoria RTBA rather than Queensland RTA"
     }
-  ]
+  ],
+  "studyVersion": "1.3.1",
+  "revalidatedAt": "2026-12-14"
 }

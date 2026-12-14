@@ -1,0 +1,2967 @@
+{
+  "studyTitle": "2026 Brisbane Bond Cleaning Pricing, Guarantee & Hidden-Fee Transparency Study",
+  "version": "1.2.0",
+  "checkedDate": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "sourceUrl": "https://bondcleanbrisbane.com/brisbane-bond-cleaning-transparency-study-2026/",
+  "methodology": "Observational static-HTML audit of public homepage plus up to 2 discovered same-origin bond-cleaning, pricing, or terms/guarantee pages per Greater Brisbane bond cleaning operator. Excludes bot walls, unreachable hosts, lead-referral brokers, product shops, off-scope sites, and JS shells under 150 words.",
+  "candidatesChecked": 77,
+  "readableSites": 72,
+  "excludedSites": 5,
+  "totals": {
+    "publishesFullBondPricing": 33,
+    "publishesFullBondPricingPct": 46,
+    "publishesTeaserPricingOnly": 4,
+    "publishesTeaserPricingOnlyPct": 6,
+    "publishesAnyPricing": 37,
+    "publishesAnyPricingPct": 51,
+    "quoteOnly": 35,
+    "quoteOnlyPct": 49,
+    "noFullBondPrice": 39,
+    "noFullBondPricePct": 54,
+    "disclosesGst": 12,
+    "disclosesGstPct": 17,
+    "disclosesExcludedAddons": 30,
+    "disclosesExcludedAddonsPct": 42,
+    "disclosesCarpetExtra": 45,
+    "disclosesCarpetExtraPct": 63,
+    "disclosesPestExtra": 34,
+    "disclosesPestExtraPct": 47,
+    "disclosesBlindsOrWallsExtra": 16,
+    "disclosesBlindsOrWallsExtraPct": 22,
+    "claimsBondGuarantee": 47,
+    "claimsBondGuaranteePct": 65,
+    "statesRecleanWindow": 38,
+    "statesRecleanWindowPct": 53,
+    "guaranteeClaimersWithWindow": 32,
+    "guaranteeClaimersWithWindowPct": 68,
+    "guaranteeClaimersWithoutWindow": 15,
+    "guaranteeClaimersWithoutWindowPct": 32,
+    "statesGuaranteeConditions": 17,
+    "statesGuaranteeConditionsPct": 24,
+    "guaranteeClaimersWithConditions": 15,
+    "guaranteeClaimersWithConditionsPct": 32,
+    "windowBuckets": {
+      "7 days": 12,
+      "5 days": 7,
+      "72h / 3 days": 15,
+      "24-48h": 4
+    },
+    "citesReiqOrRta": 24,
+    "citesReiqOrRtaPct": 33,
+    "citesReiq": 13,
+    "citesReiqPct": 18,
+    "citesRta": 16,
+    "citesRtaPct": 22,
+    "citesForm14aExplicit": 4,
+    "citesForm14aExplicitPct": 6,
+    "publishesAbn": 10,
+    "publishesAbnPct": 14,
+    "explicitPublicLiability": 14,
+    "explicitPublicLiabilityPct": 19,
+    "mentionsInsured": 48,
+    "mentionsInsuredPct": 67,
+    "publishesAbnAndPublicLiability": 1,
+    "publishesAbnAndPublicLiabilityPct": 1,
+    "publishesAbnOrPublicLiability": 23,
+    "publishesAbnOrPublicLiabilityPct": 32
+  },
+  "segments": [
+    {
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checked": 45,
+      "readable": 41,
+      "publishesFullBondPricing": 18,
+      "publishesFullBondPricingPct": 44,
+      "publishesTeaserPricingOnly": 4,
+      "publishesAnyPricing": 22,
+      "publishesAnyPricingPct": 54,
+      "quoteOnly": 19,
+      "quoteOnlyPct": 46,
+      "disclosesGst": 5,
+      "disclosesGstPct": 12,
+      "disclosesExcludedAddons": 17,
+      "disclosesExcludedAddonsPct": 41,
+      "claimsBondGuarantee": 28,
+      "claimsBondGuaranteePct": 68,
+      "statesRecleanWindow": 22,
+      "statesRecleanWindowPct": 54,
+      "statesGuaranteeConditions": 12,
+      "statesGuaranteeConditionsPct": 29,
+      "citesReiqOrRta": 16,
+      "citesReiqOrRtaPct": 39,
+      "citesForm14aExplicit": 3,
+      "citesForm14aExplicitPct": 7,
+      "publishesAbn": 3,
+      "publishesAbnPct": 7,
+      "explicitPublicLiability": 5,
+      "explicitPublicLiabilityPct": 12,
+      "mentionsInsured": 24,
+      "mentionsInsuredPct": 59
+    },
+    {
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checked": 23,
+      "readable": 22,
+      "publishesFullBondPricing": 10,
+      "publishesFullBondPricingPct": 45,
+      "publishesTeaserPricingOnly": 0,
+      "publishesAnyPricing": 10,
+      "publishesAnyPricingPct": 45,
+      "quoteOnly": 12,
+      "quoteOnlyPct": 55,
+      "disclosesGst": 4,
+      "disclosesGstPct": 18,
+      "disclosesExcludedAddons": 9,
+      "disclosesExcludedAddonsPct": 41,
+      "claimsBondGuarantee": 15,
+      "claimsBondGuaranteePct": 68,
+      "statesRecleanWindow": 12,
+      "statesRecleanWindowPct": 55,
+      "statesGuaranteeConditions": 4,
+      "statesGuaranteeConditionsPct": 18,
+      "citesReiqOrRta": 7,
+      "citesReiqOrRtaPct": 32,
+      "citesForm14aExplicit": 1,
+      "citesForm14aExplicitPct": 5,
+      "publishesAbn": 5,
+      "publishesAbnPct": 23,
+      "explicitPublicLiability": 5,
+      "explicitPublicLiabilityPct": 23,
+      "mentionsInsured": 15,
+      "mentionsInsuredPct": 68
+    },
+    {
+      "segment": "National Franchises & Multi-City Platforms",
+      "checked": 9,
+      "readable": 9,
+      "publishesFullBondPricing": 5,
+      "publishesFullBondPricingPct": 56,
+      "publishesTeaserPricingOnly": 0,
+      "publishesAnyPricing": 5,
+      "publishesAnyPricingPct": 56,
+      "quoteOnly": 4,
+      "quoteOnlyPct": 44,
+      "disclosesGst": 3,
+      "disclosesGstPct": 33,
+      "disclosesExcludedAddons": 4,
+      "disclosesExcludedAddonsPct": 44,
+      "claimsBondGuarantee": 4,
+      "claimsBondGuaranteePct": 44,
+      "statesRecleanWindow": 4,
+      "statesRecleanWindowPct": 44,
+      "statesGuaranteeConditions": 1,
+      "statesGuaranteeConditionsPct": 11,
+      "citesReiqOrRta": 1,
+      "citesReiqOrRtaPct": 11,
+      "citesForm14aExplicit": 0,
+      "citesForm14aExplicitPct": 0,
+      "publishesAbn": 2,
+      "publishesAbnPct": 22,
+      "explicitPublicLiability": 4,
+      "explicitPublicLiabilityPct": 44,
+      "mentionsInsured": 9,
+      "mentionsInsuredPct": 100
+    }
+  ],
+  "sites": [
+    {
+      "domain": "ecocleaningbrisbane.com.au",
+      "name": "ECO Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.ecocleaningbrisbane.com.au/",
+        "https://www.ecocleaningbrisbane.com.au/end-of-lease-cleaning-brisbane/",
+        "https://www.ecocleaningbrisbane.com.au/bond-cleaning-prices-brisbane/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.ecocleaningbrisbane.com.au/",
+          "snippet": "ng across Brisbane with our 7-day bond back guarantee. 1 Bedroom 1 Bathroom $449 From Full eco bond clean checklist, all rooms 2 Bedrooms 1-2 Bathrooms $48"
+        },
+        "gst": {
+          "url": "https://www.ecocleaningbrisbane.com.au/",
+          "snippet": "s, and nothing is final until we send your free quote. All prices are plus GST. View Full Pricing Get A Free Quote Get an instant price estimate Pick you"
+        },
+        "addons": {
+          "url": "https://www.ecocleaningbrisbane.com.au/",
+          "snippet": "ur booking. How much do you charge for wall washing? ▾ Wall washing is an additional service. We remove stains, pencil marks, and dirt. Pricing starts from $50 "
+        },
+        "window": {
+          "url": "https://www.ecocleaningbrisbane.com.au/",
+          "snippet": "e by 370+ Brisbane tenants Bond Cleaning Brisbane With 7-Day Bond Back Guarantee End of lease cleaning, carpet steam cleaning and pest control across Brisb"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://www.ecocleaningbrisbane.com.au/end-of-lease-cleaning-brisbane/",
+          "snippet": "is fully police-checked, trained, and covered by $10M public liability insurance. Upfront Fixed Pricing Zero hidden fees or unexpected end-of-clean surchar"
+        }
+      }
+    },
+    {
+      "domain": "swiftbondcleaning.com.au",
+      "name": "Swift Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.swiftbondcleaning.com.au/",
+        "https://www.swiftbondcleaning.com.au/bond-cleaning-brisbane"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "brisbanebondcleaners.com.au",
+      "name": "Brisbane Bond Cleaners",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://brisbanebondcleaners.com.au/",
+        "https://brisbanebondcleaners.com.au/services/bond-cleaning-brisbane/",
+        "https://brisbanebondcleaners.com.au/faq/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://brisbanebondcleaners.com.au/",
+          "snippet": "mended by these Professional Property Managers Pricing Bond Cleaning From $149 Studio/Granny Flat from $149 (3hrs labour) 1 Bedroom Property from $199 (4hrs lab"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://brisbanebondcleaners.com.au/",
+          "snippet": "endent on the size and condition of premises. Book Now Carpet Steam Cleaning From $79 Studio/Granny Flat $79 1 Bedroom Property $99 2 Bedroom Property $125 3 Be"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "probondcleaningbrisbane.com.au",
+      "name": "Pro Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.probondcleaningbrisbane.com.au/",
+        "https://www.probondcleaningbrisbane.com.au/end-of-lease-cleaning/",
+        "https://www.probondcleaningbrisbane.com.au/faqs/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.probondcleaningbrisbane.com.au/",
+          "snippet": "). Please contact us to discuss specials or discounts. Studio Granny Flat - 4 Hours Labour $199 1 Bedroom Property - 5 Hours Labour $249 2 Bedroom Property - 6 "
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.probondcleaningbrisbane.com.au/",
+          "snippet": "Dust, spot clean and Remove Grease and Oil - Complete wall washing is an additional cost. Bench tops / drawers / shelving - Cleaned inside and outside Dishwashe"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://www.probondcleaningbrisbane.com.au/",
+          "snippet": "in safe hands. Are you insured? Yes all cleaners have public liability insurance cover. Do you work weekends? We do take advanced bookings on weekends but"
+        }
+      }
+    },
+    {
+      "domain": "whiteglovecleaners.com.au",
+      "name": "White Glove Cleaners Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.whiteglovecleaners.com.au/",
+        "https://www.whiteglovecleaners.com.au/bond-cleaning-brisbane"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://www.whiteglovecleaners.com.au/bond-cleaning-brisbane",
+          "snippet": "with care. Does bond cleaning include carpet cleaning? Carpet steam cleaning is available as an optional extra. Many Queensland tenancy agreements require carpe"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "topbondcleaningbrisbane.com.au",
+      "name": "TOP Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.topbondcleaningbrisbane.com.au/",
+        "https://www.topbondcleaningbrisbane.com.au/bond-cleaning-brisbane.php",
+        "https://www.topbondcleaningbrisbane.com.au/bond-cleaning-prices-brisbane.php"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.topbondcleaningbrisbane.com.au/",
+          "snippet": "nts and units across Brisbane Northside and Southside. Fixed prices from $490 Same-day & weekend bookings Police-checked & insured Carpet & pest add-ons"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.topbondcleaningbrisbane.com.au/",
+          "snippet": "om, $629 with 2. Each extra bathroom adds $50. Add-ons Carpet steam cleaning $89 per room, or $150 / $180 whole-home packages &minus; 0 + Wall washing From"
+        },
+        "window": {
+          "url": "https://www.topbondcleaningbrisbane.com.au/",
+          "snippet": "our property manager flags anything on our checklist , tell us within 7 working days and we come back and re-clean it free. Trusted by tenants of Brisbane's le"
+        },
+        "form14a": null,
+        "abn": {
+          "url": "https://www.topbondcleaningbrisbane.com.au/",
+          "snippet": "rprise Pty Ltd T/A TOP Bond Cleaning Brisbane &middot; ABN 80 685 138 274 Services Bond Cleaning End of Lease Cleaning Exit Cleaning Vacate Cleaning"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "reliablebondcleaning.com.au",
+      "name": "Reliable Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://reliablebondcleaning.com.au/",
+        "https://reliablebondcleaning.com.au/best-bond-cleaning-services-brisbane/",
+        "https://reliablebondcleaning.com.au/terms-and-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "shinybondcleaning.com.au",
+      "name": "Shiny Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://shinybondcleaning.com.au/",
+        "https://shinybondcleaning.com.au/bond-back-guarantee/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": true,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://shinybondcleaning.com.au/",
+          "snippet": "Shiny Bond Cleaning Ipswich | Logan Bond Cleaners | From $45 Skip to content Home About Us Get a Free Quote Bond Back Guarantee Contact"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://shinybondcleaning.com.au/bond-back-guarantee/",
+          "snippet": "d using standard cleaning methods Mould or pest issues not included in your original quote Areas/items not part of the original service or checklist Feedback re"
+        },
+        "window": {
+          "url": "https://shinybondcleaning.com.au/bond-back-guarantee/",
+          "snippet": "charge . What Does the Bond Back Guarantee Include? A 5-day free re-clean period after your service Checklist-based cleaning aligned with agent expectation"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "starbondcleaning.net.au",
+      "name": "Star Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.starbondcleaning.net.au/",
+        "https://www.starbondcleaning.net.au/cleaning-services/bond-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://www.starbondcleaning.net.au/",
+          "snippet": "on. The services and output we deliver remains under a 5-Day guarantee. In case of any unlikely event, we are known to provide end of lease clean"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "superiorbondcleaningbrisbane.com.au",
+      "name": "Superior Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://superiorbondcleaningbrisbane.com.au/",
+        "https://superiorbondcleaningbrisbane.com.au/our-finest-bond-cleaning-results-across-brisbane/",
+        "https://superiorbondcleaningbrisbane.com.au/information-we-need-for-accurate-quote/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://superiorbondcleaningbrisbane.com.au/",
+          "snippet": "vices required, ensuring fair and transparent pricing. Bond Cleaning Starts from $199 A complete end-of-lease clean covering all essential areas required by rea"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://superiorbondcleaningbrisbane.com.au/",
+          "snippet": "leaning starts from $199, carpet cleaning from $79 and pest control from $99. These are base rates: the actual price depends on the size and condition"
+        },
+        "window": {
+          "url": "https://superiorbondcleaningbrisbane.com.au/",
+          "snippet": "gent identifies a cleaning issue, notify us within the 5-day period with photos of the problem areas and a copy of the agent's report (if avai"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "cleanbond.com.au",
+      "name": "CleanBond",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://cleanbond.com.au/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://cleanbond.com.au/",
+          "snippet": "Bond Cleaning Brisbane | From $800 | 7-Day Guarantee | CleanBond CLEAN BOND Brisbane · Logan · Ipswich Servic"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://cleanbond.com.au/",
+          "snippet": "Bond Cleaning Brisbane | From $800 | 7-Day Guarantee | CleanBond CLEAN BOND Brisbane · Logan · Ipswich Services Our Work About"
+        },
+        "form14a": null,
+        "abn": {
+          "url": "https://cleanbond.com.au/",
+          "snippet": "rotected] Brisbane · Logan · Ipswich © 2026 CleanBond. ABN 56 569 477 429. All prices subject to inspection and quote. Aussie owned & operated · cle"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "brisbanecleaningbond.com.au",
+      "name": "Brisbane Cleaning Bond",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://brisbanecleaningbond.com.au/",
+        "https://brisbanecleaningbond.com.au/end-of-lease-cleaning-brisbane/",
+        "https://brisbanecleaningbond.com.au/terms-and-conditions"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://brisbanecleaningbond.com.au/",
+          "snippet": "e hour. Your price is guaranteed before we start. $289 1Bed House or Unit $329 2Bed House or Unit $479 3Bed House or Unit $629 4Bed House or Unit $929 5Bed Hous"
+        },
+        "gst": {
+          "url": "https://brisbanecleaningbond.com.au/end-of-lease-cleaning-brisbane/",
+          "snippet": "Unit $929 5Bed House or Unit $1199 6Bed House or Unit All prices include GST. Prices shown are starting rates for standard conditions. Final price may"
+        },
+        "addons": {
+          "url": "https://brisbanecleaningbond.com.au/",
+          "snippet": "e able to check with the lease if you wish. We provide carpet steam cleaning as an add-on for any bond clean . What's an REIQ-approved cleaning checklist? + REI"
+        },
+        "window": {
+          "url": "https://brisbanecleaningbond.com.au/",
+          "snippet": "You get documentation of exactly what was cleaned. 🔁 72-Hour Free Re-Clean Guarantee If your property manager finds any issue within 72 hours of your clean, we"
+        },
+        "form14a": null,
+        "abn": {
+          "url": "https://brisbanecleaningbond.com.au/",
+          "snippet": "e suburbs, QLD Phone: 0735215066 ... Email: Contact Us ABN: 80685493065 © 2026 Brisbane Cleaning Bond. - All Rights Reserved. Privacy Policy | Ter"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "exitcleanbrisbane.com.au",
+      "name": "Exit Clean Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://exitcleanbrisbane.com.au/",
+        "https://exitcleanbrisbane.com.au/bond-cleaning-brisbane-2/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "mybondcleaning.com.au",
+      "name": "My Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://mybondcleaning.com.au/",
+        "https://www.mybondcleaning.com.au/cleaning-services/bond-cleaning-paddington/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://mybondcleaning.com.au/",
+          "snippet": "4.9 on Google 🌿 Bond-Back Guarantee Not satisfied? We return within 72 hours and re-clean at no extra cost. 🌿 Same-Day Availability Urgent clean neede"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "rentalbondcleaningbrisbane.com.au",
+      "name": "Rental Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://rentalbondcleaningbrisbane.com.au/",
+        "https://rentalbondcleaningbrisbane.com.au/bond-cleaning-chermside/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://rentalbondcleaningbrisbane.com.au/bond-cleaning-chermside/",
+          "snippet": "prices include GST, cleaning products, and equipment. STUDIO / GRANNY FLAT Start from $149 Approx. 3 hrs labour 1 Bedroom Unit Start from $199 Approx. 4 hrs lab"
+        },
+        "gst": {
+          "url": "https://rentalbondcleaningbrisbane.com.au/bond-cleaning-chermside/",
+          "snippet": "mside properties are 2-4 bedroom homes and townhouses. All prices include GST, cleaning products, and equipment. STUDIO / GRANNY FLAT Start from $149 Ap"
+        },
+        "addons": null,
+        "window": {
+          "url": "https://rentalbondcleaningbrisbane.com.au/bond-cleaning-chermside/",
+          "snippet": "flags any cleaning issues, our professional team will return to re-clean the spot within 72 hours at absolutely no extra cost to you. 7-Day Re-Clean Guarantee I"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "goldstarbondcleaning.com.au",
+      "name": "Gold Star Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://goldstarbondcleaning.com.au/",
+        "https://goldstarbondcleaning.com.au/terms-and-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": true,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://goldstarbondcleaning.com.au/",
+          "snippet": "Gold Star Bond Cleaning Brisbane | Logan | Ipswich | From $40 Skip to content Home About Us Services Bond Cleaning Brisbane Carpet Clean"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://goldstarbondcleaning.com.au/terms-and-conditions/",
+          "snippet": "vered under the service guarantee. Ceiling cleaning is not included in any bond cleaning package. Wall washing is excluded unless explicitly requested and quote"
+        },
+        "window": {
+          "url": "https://goldstarbondcleaning.com.au/terms-and-conditions/",
+          "snippet": "exceptional quality and ensure client satisfaction. A 7-day service guarantee applies to all full bond cleaning packages. If the real estate agent ident"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "thebestbondcleaning.com",
+      "name": "The Best Bond Cleaning Group",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.thebestbondcleaning.com.au/",
+        "https://www.thebestbondcleaning.com.au/our-services/bond-cleaning-services/",
+        "https://www.thebestbondcleaning.com.au/terms-and-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://www.thebestbondcleaning.com.au/our-services/bond-cleaning-services/",
+          "snippet": "nd we'll fix it for free. Is carpet cleaning included? Carpet steam cleaning is available as an add-on and isn't part of the standard bond clean package. Prev H"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "brisbaneendofleaseclean.com.au",
+      "name": "Brisbane End of Lease Clean",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://brisbaneendofleaseclean.com.au/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": true,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://brisbaneendofleaseclean.com.au/",
+          "snippet": "Brisbane End of Lease Clean - From $40 | 100% Satisfaction Skip to content Home Get Instant Quote Privacy Policy"
+        },
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "a1bondcleaners.com.au",
+      "name": "A1 Bond Cleaners",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://a1bondcleaners.com.au/",
+        "https://a1bondcleaners.com.au/price-list/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://a1bondcleaners.com.au/price-list/",
+          "snippet": "eaning starting from House / Unit Time (approx.) Price 1 Bed 1 Bath 4 hrs $440 2 Bed 1 Bath 5 hrs 30 mins $485 3 Bed 1 Bath 8 hrs $570 4 Bed 2 Bath 10 hrs $725 "
+        },
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaningannerley.com.au",
+      "name": "Bond Cleaning Annerley",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://bondcleaningannerley.com.au/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://bondcleaningannerley.com.au/",
+          "snippet": "ee If the cleaning falls short of your expectations, a re-clean will be conducted free of charge within 72 hours. The policy demonstrates to uphold services whe"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "jdbondcleaning.com.au",
+      "name": "JD Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://jdbondcleaning.com.au/",
+        "https://www.jdbondcleaning.com.au/bond-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://jdbondcleaning.com.au/",
+          "snippet": "e agency approved, police-checked cleaners, and a free 72-hour re-clean guarantee. 100% Bond Refund Police Checked 72-Hr Free Re-Clean 4.9/5 (500+ Google Re"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://jdbondcleaning.com.au/",
+          "snippet": "ning staff are background verified and covered by $10M public liability insurance. 100% Bond Return Rate Welcome to JD Bond Cleaning Professional Bond Clean"
+        }
+      }
+    },
+    {
+      "domain": "gsbondcleaningbrisbane.com.au",
+      "name": "GS Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://gsbondcleaningbrisbane.com.au/",
+        "https://gsbondcleaningbrisbane.com.au/end-of-lease-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": true,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://gsbondcleaningbrisbane.com.au/",
+          "snippet": "risbane. Get the quote today. Book In Less Than 60 Sec Move In/Outs & Deep Cleaning services only $59 Recurring discounts (monthly 5% off) Simple flat rate pric"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://gsbondcleaningbrisbane.com.au/",
+          "snippet": "ob. 5- Day Guarantee Bond Cleaning Brisbane provides a 5-day guarantee during which period our cleaners will come back to reclean your property t"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "acebondcleaning.com.au",
+      "name": "Ace Bond Cleaning",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://acebondcleaning.com.au/",
+        "https://acebondcleaning.com.au/end-of-lease-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "acebondcleaningbrisbane.com.au",
+      "name": "Ace Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://acebondcleaningbrisbane.com.au/",
+        "https://acebondcleaningbrisbane.com.au/services/bond-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "allbondcleanbrisbane.com.au",
+      "name": "All Bond Clean Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.allbondcleanbrisbane.com.au/",
+        "https://www.allbondcleanbrisbane.com.au/end-of-lease-cleaning-brisbane/",
+        "https://www.allbondcleanbrisbane.com.au/bond-cleaning-brisbane-suburbs-guide-pricing-availability/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.allbondcleanbrisbane.com.au/bond-cleaning-brisbane-suburbs-guide-pricing-availability/",
+          "snippet": "to achieve a satisfactory bond clean. Property size 4 Bedroom House AUD 650 - AUD 900 Add-on services can also be added to the existing price for the bond clean"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://www.allbondcleanbrisbane.com.au/",
+          "snippet": "n North Brisbane offers a 100% service guarantee, free re-cleaning within 7 days Professional and Top end of lease cleaning Brisbane Do you wish to secure"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleanernorthbrisbane.com.au",
+      "name": "Bond Cleaner North Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://bondcleanernorthbrisbane.com.au/",
+        "https://bondcleanernorthbrisbane.com.au/bond-cleaning-brisbane"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "webondclean.com.au",
+      "name": "We Bond Clean",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://webondclean.com.au/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": true,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://webondclean.com.au/",
+          "snippet": "artments / Units Prices, including GST, starting from: Studio/1 Bed, 1 Bath $440 2 Bed, 1 Bath $550 3 Bed, 1 Bath $605 2 Bed, 2 Bath $660 3 Bed, 2 Bath $770 4 B"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://webondclean.com.au/",
+          "snippet": "ed, 2 Bath $880 3 Bed, 2 Bath $990 4 Bed, 2 Bath $1100 Optional Extras Prices provided upon request: Venetian Blinds or Shutters Garage / Carport / Allocated Ca"
+        },
+        "window": {
+          "url": "https://webondclean.com.au/",
+          "snippet": "er isn't satisfied with any aspect of our clean, we'll return and fix it within 72 hours free of charge - no questions asked. T & C's apply. Fast, Flexible & Re"
+        },
+        "form14a": {
+          "url": "https://webondclean.com.au/",
+          "snippet": "is completed. Completion of the Exit Condition Report (Form 14a) in line with RTA standards. Digital or physical copy provided for your re"
+        },
+        "abn": null,
+        "publicLiability": {
+          "url": "https://webondclean.com.au/",
+          "snippet": "r original service. Liability We are fully insured for public liability; however, accidental damage must be reported within 24 hours for coverage"
+        }
+      }
+    },
+    {
+      "domain": "sparkbondcleaning.com.au",
+      "name": "Spark Bond Cleaning",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.sparkbondcleaning.com.au/",
+        "https://www.sparkbondcleaning.com.au/services/bond-cleaning.html"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": true,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.sparkbondcleaning.com.au/",
+          "snippet": "Estimated Investment Flat-rate RTA standard quote $ -- 3 Bed / 2 Bath Bond Clean $620 Double Garage $65 Carpet Steam Clean $165 Window Clean $0 Book Cleaning No"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://www.sparkbondcleaning.com.au/",
+          "snippet": "Return Pass 100% Police Checked Vetted & Trained Staff 72-Hour Free Re-Clean Zero-Risk Bond Guarantee RTA Form 14a Approved Real Estate Standard Compli"
+        },
+        "form14a": {
+          "url": "https://www.sparkbondcleaning.com.au/",
+          "snippet": "aff 72-Hour Free Re-Clean Zero-Risk Bond Guarantee RTA Form 14a Approved Real Estate Standard Compliant 100% Satisfaction Guarantee 1,500+"
+        },
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "gleamifybondcleaning.com.au",
+      "name": "Gleamify Bond Cleaning",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.gleamifybondcleaning.com.au/",
+        "https://www.gleamifybondcleaning.com.au/bond-cleaning-brisbane/",
+        "https://www.gleamifybondcleaning.com.au/cleaning-price-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaning-brisbane.com.au",
+      "name": "Fresh Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://bondcleaning-brisbane.com.au/",
+        "https://bondcleaning-brisbane.com.au/end-of-lease-cleaning/",
+        "https://bondcleaning-brisbane.com.au/terms-and-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://bondcleaning-brisbane.com.au/end-of-lease-cleaning/",
+          "snippet": "ase cleaning include : Know that you're covered by our 72-hour guarantee Your landlord's inspection will always be a cause for concern. That's why"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "shinebondclean.com.au",
+      "name": "Shine Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://shinebondclean.com.au/",
+        "https://shinebondclean.com.au/bond-cleaning-brisbane/",
+        "https://shinebondclean.com.au/faqs/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": {
+          "url": "https://shinebondclean.com.au/",
+          "snippet": "Lease Cleaning Certificate A detailed receipt, Invoice GST Included A FREE Re-Cleaning if Needed Brisbane Check our rates Melbourne Check our"
+        },
+        "addons": null,
+        "window": {
+          "url": "https://shinebondclean.com.au/",
+          "snippet": "Now Get a Free Estimate Plus, this package includes A 7-day warranty An End of Lease Cleaning Certificate A detailed receipt, Invoice GST Inclu"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "abcbondcleaningbrisbane.com.au",
+      "name": "ABC Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.abcbondcleaningbrisbane.com.au/",
+        "https://www.abcbondcleaningbrisbane.com.au/end-of-lease-cleaning/",
+        "https://www.abcbondcleaningbrisbane.com.au/faq/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "24-48h",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.abcbondcleaningbrisbane.com.au/",
+          "snippet": "nd of lease cleaning services, please contact us on... Studio Granny Flat - $149 1 Bedroom Property - $249 2 Bedroom Property - $299 3 Bedroom Property - $349 4"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.abcbondcleaningbrisbane.com.au/end-of-lease-cleaning/",
+          "snippet": "nds dusted Floors vacuumed and mopped, cobwebs removed Optional extras Carpet steam cleaning for bedrooms, living areas and stairs Flea and pest treatme"
+        },
+        "window": {
+          "url": "https://www.abcbondcleaningbrisbane.com.au/",
+          "snippet": "ur home or office is not cleaned to your satisfaction, contact us within 24 hours and we will reclean that area. Whatever the size and nature of the cleanin"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://www.abcbondcleaningbrisbane.com.au/faq/",
+          "snippet": "e you insured? Yes, every cleaner has $10,000,000 P/L (public liability) Insurance. What hours do you operate? We are open 9.am to 5.30pm Monday t"
+        }
+      }
+    },
+    {
+      "domain": "cleancutbondcleaning.com.au",
+      "name": "Clean Cut Bond Cleaning",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.cleancutbondcleaning.com.au/",
+        "https://www.cleancutbondcleaning.com.au/bond-cleaning/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "ecobondcleaningbrisbane.com.au",
+      "name": "ECO Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://ecobondcleaningbrisbane.com.au/",
+        "https://ecobondcleaningbrisbane.com.au/end-of-lease-cleaning-brisbane/",
+        "https://ecobondcleaningbrisbane.com.au/bond-cleaning-prices-brisbane/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://ecobondcleaningbrisbane.com.au/",
+          "snippet": "ners Highly recommended by Brisbane real estate agents Upfront prices from $450 + GST Brisbane & Moreton Bay, open every day Get My Free Quote Call 0435 6"
+        },
+        "gst": {
+          "url": "https://ecobondcleaningbrisbane.com.au/",
+          "snippet": "ommended by Brisbane real estate agents Upfront prices from $450 + GST Brisbane & Moreton Bay, open every day Get My Free Quote Call 0435 665 500"
+        },
+        "addons": {
+          "url": "https://ecobondcleaningbrisbane.com.au/",
+          "snippet": "ize of the property, and we'll send you a fixed quote. Optional add-ons Carpet steam cleaning $80 + GST / room Pest control & flea treatment $110 + GST G"
+        },
+        "window": {
+          "url": "https://ecobondcleaningbrisbane.com.au/",
+          "snippet": "e-clean it free. 100% Bond Back Guarantee (T&Cs apply) 7-Day Free Re-Clean Fully insured, police-checked cleaners Highly recommended by Brisbane real"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "platinumbondcleaning.com.au",
+      "name": "Platinum Bond Cleaning",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://platinumbondcleaning.com.au/",
+        "https://platinumbondcleaning.com.au/end-of-lease-cleaning/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://platinumbondcleaning.com.au/",
+          "snippet": "k End Of Lease Cleaning Across Brisbane & Gold Coast ✓ Bond Cleaning Starts From $299 ✓ Brisbane & Gold Coast Wide ✓ Professional Local Team ✓ Detailed End Of L"
+        },
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaningbrisbane.au",
+      "name": "Bond Cleaning Brisbane AU",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.bondcleaningbrisbane.au/",
+        "https://www.bondcleaningbrisbane.au/bond-cleaning/",
+        "https://www.bondcleaningbrisbane.au/bond-cleaning-cost-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaningbrisbaneco.com.au",
+      "name": "Bond Cleaning Brisbane Co",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.bondcleaningbrisbaneco.com.au/",
+        "https://www.bondcleaningbrisbaneco.com.au/end-of-lease-cleaning-brisbane/",
+        "https://www.bondcleaningbrisbaneco.com.au/pricing/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": true,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.bondcleaningbrisbaneco.com.au/pricing/",
+          "snippet": "rantee (a free re-clean if your agent flags anything). Studio or 1 bed 1 bathroom · 3-4 hours · Team of 2 $299 fixed Get a Free Quote Most booked 2 bed 1 bathro"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.bondcleaningbrisbaneco.com.au/",
+          "snippet": "ater extraction. Heavy stains, pet odour treatment and flea treatment are quoted separately if you need them. What happens if my agent finds something after the"
+        },
+        "window": null,
+        "form14a": {
+          "url": "https://www.bondcleaningbrisbaneco.com.au/",
+          "snippet": "room Every room, cleaned to the exit condition report (Form 14a) your property manager will walk through. These are the items agents flag"
+        },
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "aonebondcleaning.com",
+      "name": "A One Bond Cleaning Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.aonebondcleaning.com/",
+        "https://www.aonebondcleaning.com/end-of-lease-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://www.aonebondcleaning.com/",
+          "snippet": "or landlord is dissatisfied with our cleaning, we will return within 7 days of the day we cleaned your property and do a complimentary re-clean. A One"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaningipswich.com.au",
+      "name": "Bond Cleaning Ipswich & SEQ",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://bondcleaningipswich.com.au/",
+        "https://bondcleaningipswich.com.au/end-of-lease-cleaning-ipswich/",
+        "https://bondcleaningipswich.com.au/how-much-does-bond-cleaning-cost-in-ipswich/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://bondcleaningipswich.com.au/end-of-lease-cleaning-ipswich/",
+          "snippet": "er hour (studio or small apartment) Standard Package : 1 Bedroom Unit starting at $100, 2 Bedroom Unit starting at $150 Deluxe Package : 1 Bedroom Unit starting"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://bondcleaningipswich.com.au/",
+          "snippet": "ices Customize your cleaning package with our range of add-on services: Carpet Cleaning : Starting $40 per room Pest Control : Starting at $99 Upholstery"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bondcleaningservicebrisbane.com",
+      "name": "Bond Cleaning Service Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://bondcleaningservicebrisbane.com/",
+        "https://bondcleaningservicebrisbane.com/bond-cleaning-brisbane",
+        "https://bondcleaningservicebrisbane.com/bond-cleaning-cost-brisbane"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://bondcleaningservicebrisbane.com/bond-cleaning-cost-brisbane",
+          "snippet": "g, balconies, curtains, blinds, upholstery and pest or flea treatment are quoted separately from the standard clean. ✓ Access: stairs, apartment parking and dif"
+        },
+        "window": {
+          "url": "https://bondcleaningservicebrisbane.com/",
+          "snippet": "local independent cleaning teams Nothing to pay today 7-Day Re-clean Support for eligible checklist items Carpet and pest control available Wha"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "fullbondclean.com.au",
+      "name": "Full Bond Clean Brisbane",
+      "segment": "Dedicated Brisbane Bond Specialists",
+      "checkedUrls": [
+        "https://www.fullbondclean.com.au/",
+        "https://www.fullbondclean.com.au/how-much-does-a-bond-cleaning-cost"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.fullbondclean.com.au/how-much-does-a-bond-cleaning-cost",
+          "snippet": "helps you prepare your budget: Property Size Estimated Bond Cleaning Cost Studio apartment $200-$350 1-bedroom apartment $200-$350 2-bedroom apartment or house "
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.fullbondclean.com.au/how-much-does-a-bond-cleaning-cost",
+          "snippet": "requested. Additional Cleaning Service Estimated Cost Carpet steam cleaning $30-$60 per room Oven cleaning $50-$100 Interior window cleaning $5-$15 per wi"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "epsclean.com.au",
+      "name": "EPS Clean",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://epsclean.com.au/",
+        "https://epsclean.com.au/end-of-lease-cleaning-brisbane/",
+        "https://epsclean.com.au/cleaning-prices-brisbane/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://epsclean.com.au/end-of-lease-cleaning-brisbane/",
+          "snippet": ") Menu End of Lease Cleaning Brisbane: Fixed Prices An end of lease (bond) clean with EPS Clean costs from $525 ex GST ($577.50 inc GST) for a 1 bedroom, 1 bath"
+        },
+        "gst": {
+          "url": "https://epsclean.com.au/end-of-lease-cleaning-brisbane/",
+          "snippet": "ices An end of lease (bond) clean with EPS Clean costs from $525 ex GST ($577.50 inc GST) for a 1 bedroom, 1 bathroom unit, up to $930 ex GST ($1,"
+        },
+        "addons": {
+          "url": "https://epsclean.com.au/end-of-lease-cleaning-brisbane/",
+          "snippet": "ex GST ($82.50 inc GST), and only with your approval. Optional extras Flea / pest treatment (pets at home): $120 ex GST ($132 inc GST) Carpet steam c"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": {
+          "url": "https://epsclean.com.au/",
+          "snippet": "6 Essential Property Solutions Pty Ltd t/a EPS Clean · ABN 15 664 632 848 · epsclean.com.au Close Menu Home Commercial Residential Builders Blog Con"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "nestcleaningbrisbane.com.au",
+      "name": "Nest Cleaning Brisbane",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://nestcleaningbrisbane.com.au/",
+        "https://nestcleaningbrisbane.com.au/bond-cleaning-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://nestcleaningbrisbane.com.au/bond-cleaning-brisbane/",
+          "snippet": "ane cleaning business 330+ Reviews 4.3 stars on Google 5-Day Guarantee We return and fix any issues free of charge Agent-Ready We work with real"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "jmdcleaning.com.au",
+      "name": "JMD Cleaning Services",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://jmdcleaning.com.au/",
+        "https://jmdcleaning.com.au/end-of-lease-cleaning/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "cleanily.com.au",
+      "name": "Cleanily",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://cleanily.com.au/",
+        "https://cleanily.com.au/end-of-lease-cleaning/",
+        "https://cleanily.com.au/terms-of-service/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://cleanily.com.au/terms-of-service/",
+          "snippet": "ional charge, subject to the following conditions: The re-clean request is made within 5 days of the original clean The property has not been occupied or used s"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "brisbanecleaningangels.com.au",
+      "name": "Brisbane Cleaning Angels",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://brisbanecleaningangels.com.au/",
+        "https://brisbanecleaningangels.com.au/bond-clean-brisbane/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "joniscleaning.com.au",
+      "name": "Jonis Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://www.joniscleaning.com.au/",
+        "https://www.joniscleaning.com.au/how-to-prepare-for-end-of-lease-carpet-cleaning-inspection/",
+        "https://www.joniscleaning.com.au/mini-split-cleaning-guide-costs-steps-benefits/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "cleaneronthego.com.au",
+      "name": "Cleaner On The Go",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://www.cleaneronthego.com.au/",
+        "https://www.cleaneronthego.com.au/bond-cleaning-brisbane.php",
+        "https://www.cleaneronthego.com.au/pricing.php"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "5 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://www.cleaneronthego.com.au/",
+          "snippet": "uthside and East, with a free carpet steam clean and a 5-day re-clean guarantee. Get Instant Quote Call 0481 163 464 20,000+ cleans completed over 10 year"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "sunshinestatehomecleaning.com.au",
+      "name": "Sunshine State Home Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://sunshinestatehomecleaning.com.au/",
+        "https://sunshinestatehomecleaning.com.au/services/bond-cleaning.html"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": true,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://sunshinestatehomecleaning.com.au/",
+          "snippet": "Cleaning Specialized / Custom Quote NUMBER OF BEDROOMS 1 Bedroom ($160) 2 Bedrooms ($180) 3 Bedrooms ($200) 4 Bedrooms ($220) 5 Bedrooms ($240) 6 Bedrooms ($260"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://sunshinestatehomecleaning.com.au/",
+          "snippet": "cleans , end-of-lease vacate bond cleaning backed by a 72-hour re-clean guarantee, and hot-water extraction for carpets , lounge upholstery, and area rugs."
+        },
+        "form14a": {
+          "url": "https://sunshinestatehomecleaning.com.au/",
+          "snippet": "p-to-bottom sanitization Bond & End of Lease Clean RTA Form 14a exit standard & re-cleans CARPET & FABRIC CARE Carpet Steam Cleaning ↗ Com"
+        },
+        "abn": null,
+        "publicLiability": {
+          "url": "https://sunshinestatehomecleaning.com.au/",
+          "snippet": "h practical training. We maintain full $10,000,000 AUD Public Liability Insurance for complete homeowner and property manager peace of mind. Do I need to su"
+        }
+      }
+    },
+    {
+      "domain": "dashcleaning.com.au",
+      "name": "Dash Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://www.dashcleaning.com.au/",
+        "https://www.dashcleaning.com.au/cleaning-services-brisbane/bond-cleaning-brisbane",
+        "https://www.dashcleaning.com.au/cleaning-resources/bond-cleaning-cost-brisbane"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.dashcleaning.com.au/cleaning-services-brisbane/bond-cleaning-brisbane",
+          "snippet": "f bond cleaning in Brisbane . Property Size Price from Studio/1 bedroom $320 2 bedrooms $450 3 bedrooms $600 4 bedrooms Get a custom quote Extra bathroom +$70 B"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://www.dashcleaning.com.au/cleaning-services-brisbane/bond-cleaning-brisbane",
+          "snippet": "Full vacuum throughout, hard floors swept and mopped. Carpet cleaning is available as an add-on and required under many Brisbane lease agreements. Bathrooms Sho"
+        },
+        "window": {
+          "url": "https://www.dashcleaning.com.au/",
+          "snippet": "bond clean. Quote code \"DASHSUMMER10\" when enquiring. 72-hour re-clean guarantee Photo proof of every job Eco-friendly, pet-safe products 5.0 Google Review"
+        },
+        "form14a": null,
+        "abn": {
+          "url": "https://www.dashcleaning.com.au/",
+          "snippet": "il: contact@dashcleaning.com.au See our Google reviews ABN 54 519 977 802 Services Bond cleaning Brisbane Carpet cleaning Brisbane Regular home clea"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "localbunchcleaning.com.au",
+      "name": "Local Bunch Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://localbunchcleaning.com.au/",
+        "https://localbunchcleaning.com.au/end-of-lease-cleaning-brisbane/",
+        "https://localbunchcleaning.com.au/pricing/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://localbunchcleaning.com.au/",
+          "snippet": "operty size, GST included Property size Starting price Studio from $ 295 1 bed, 1 bath from $ 350 2 bed, 1 bath from $ 450 2 bed, 2 bath from $ 550 3 bed, 1 bat"
+        },
+        "gst": {
+          "url": "https://localbunchcleaning.com.au/",
+          "snippet": "nd-of-lease cleaning starting prices by property size, GST included Property size Starting price Studio from $ 295 1 bed, 1 bath from $ 350 2"
+        },
+        "addons": null,
+        "window": {
+          "url": "https://localbunchcleaning.com.au/",
+          "snippet": "kes. spotless, promise! BOND-BACK GUARANTEE in writing 72 hour re-clean guarantee On time, every time The quote is the price Insured & police-checked 10,000"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "easybliss.com.au",
+      "name": "Easy Bliss Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://easybliss.com.au/",
+        "https://easybliss.com.au/bond-cleaning-brisbane/",
+        "https://easybliss.com.au/cleaning-prices-brisbane/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://easybliss.com.au/bond-cleaning-brisbane/",
+          "snippet": "Bond Cleaning Brisbane from $480 | End of Lease | Easy Bliss Skip to content Call us: 0427826061 Envelope U"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://easybliss.com.au/bond-cleaning-brisbane/",
+          "snippet": "#10003; Floors: vacuum all floors and mop hard floors. Carpet steam cleaning is a separate service &#10003; Edges & details: skirting boards, doors and frames, "
+        },
+        "window": {
+          "url": "https://easybliss.com.au/bond-cleaning-brisbane/",
+          "snippet": "ease standards Upfront pricing - published, not hidden 72-Hour Re-Clean Policy on the booked scope See Your Price & Book Online No address, no email, not"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://easybliss.com.au/bond-cleaning-brisbane/",
+          "snippet": "ed through a structured, repeatable system. $10M Cover public liability insurance carried by every Easy Bliss cleaning team, so your end-of-lease clean is c"
+        }
+      }
+    },
+    {
+      "domain": "ousie.com.au",
+      "name": "Ousie Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://ousie.com.au/",
+        "https://ousie.com.au/services/end-of-lease-cleaning",
+        "https://ousie.com.au/guides/house-cleaning-cost-australia"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://ousie.com.au/",
+          "snippet": "cleaning, moving in or out, or getting back on track. End-of-lease cleans from $266. Everything in a regular clean Oven, fridge and detailed areas Products an"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://ousie.com.au/services/end-of-lease-cleaning",
+          "snippet": "eam cleaning or outside windows? No. External windows, carpet steam cleaning and pest control are not included. If your lease asks for them, book a specialist s"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": {
+          "url": "https://ousie.com.au/",
+          "snippet": "- across Australia. Jonke Group (Pty) Ltd T/A Ousie · ABN 82 636 986 224 Services Regular House Cleaning Deep Cleaning End of Lease Cleaning NDIS &"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "thesparklesquadcleaning.com.au",
+      "name": "The Sparkle Squad Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://thesparklesquadcleaning.com.au/",
+        "https://thesparklesquadcleaning.com.au/bond-cleaning.php"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "24-48h",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://thesparklesquadcleaning.com.au/bond-cleaning.php",
+          "snippet": "ts re-cleaning? If anything is missed, we offer a free re-clean within 48 hours to ensure your property meets inspection requirements. How long does end o"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://thesparklesquadcleaning.com.au/",
+          "snippet": "Trusted & Fully Compliant We proudly display our ABN, public liability insurance, and police-checked staff to meet Australian compliance and trust standard"
+        }
+      }
+    },
+    {
+      "domain": "shinexcleaningexpert.com.au",
+      "name": "Shinex Cleaning Expert",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://shinexcleaningexpert.com.au/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://shinexcleaningexpert.com.au/",
+          "snippet": "igh-reach equipment Streak-free results Learn more → ✨ Add-on Services Oven cleaning, wall washing, garage cleaning, balcony scrubbing and more extras"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://shinexcleaningexpert.com.au/",
+          "snippet": "sked. 2 Fully Licensed & Insured Police-cleared staff, public liability insurance and all relevant industry certifications. 3 Eco-Friendly Products We use b"
+        }
+      }
+    },
+    {
+      "domain": "bestcleanservices.com.au",
+      "name": "Best Clean Services",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://bestcleanservices.com.au/",
+        "https://bestcleanservices.com.au/bond-cleaning-redlands/",
+        "https://bestcleanservices.com.au/terms-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://bestcleanservices.com.au/bond-cleaning-redlands/",
+          "snippet": "ved and floor swept out Shelving and cupboards cleaned Venetian blinds are an extra charge. We 100% guarantee our work Something not quite right? No fuss, we'll"
+        },
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "northbrisbanecleaningcompany.com.au",
+      "name": "North Brisbane Cleaning Company",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://www.northbrisbanecleaningcompany.com.au/",
+        "https://www.northbrisbanecleaningcompany.com.au/bond-cleaning-north-lakes"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": {
+          "url": "https://www.northbrisbanecleaningcompany.com.au/bond-cleaning-north-lakes",
+          "snippet": "it in your enquiry so we can include it in your quote. Optional extras Carpet cleaning and flea treatment in North Lakes Many North Lakes leases ask for"
+        },
+        "window": {
+          "url": "https://www.northbrisbanecleaningcompany.com.au/",
+          "snippet": "r new home. For added peace of mind, our complimentary 7-Day Workmanship Warranty covers eligible cleaning items within your agreed scope. Conditions apply."
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "bardonclean.au",
+      "name": "Bardon Clean",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://bardonclean.au/",
+        "https://bardonclean.au/bond-cleaning-brisbane/",
+        "https://bardonclean.au/our-rates/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://bardonclean.au/",
+          "snippet": "irect line. Read Jack's story → Comparing quotes? $20m public liability, above-award pay and clean equipment for every home. See what's in our rat"
+        }
+      }
+    },
+    {
+      "domain": "servicesbrisbane.com.au",
+      "name": "Services Brisbane",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://www.servicesbrisbane.com.au/",
+        "https://www.servicesbrisbane.com.au/end-of-lease-cleaning-services/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.servicesbrisbane.com.au/end-of-lease-cleaning-services/",
+          "snippet": "an removable filter * Please read A Few Points to Note 2 BEDROOMS $ 595 Check what's included Points to Note BOOK ONLINE 3 BEDROOMS $ 695 Check wh"
+        },
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "ecoservicesau.com",
+      "name": "EcoServices Brisbane",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://ecoservicesau.com/",
+        "https://ecoservicesau.com/services/bond-cleaning.html",
+        "https://ecoservicesau.com/terms.html"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://ecoservicesau.com/services/bond-cleaning.html",
+          "snippet": "and requirements. Property Size Bathrooms Price (AUD) 1 Bedroom 1 $429 2 Bedrooms 1 $506 2 Bedrooms 2 $572 3 Bedrooms 1 $649 3 Bedrooms 2 $715 4 Bedrooms 2 $836"
+        },
+        "gst": {
+          "url": "https://ecoservicesau.com/services/bond-cleaning.html",
+          "snippet": "3 Bedrooms 2 $715 4 Bedrooms 2 $836 5 Bedrooms 2 $957 Prices exclude GST (10% added at checkout). Optional extras: carpet steam cleaning from $90,"
+        },
+        "addons": {
+          "url": "https://ecoservicesau.com/services/bond-cleaning.html",
+          "snippet": "oms 2 $957 Prices exclude GST (10% added at checkout). Optional extras: carpet steam cleaning from $90, oven deep clean $60, move-in/out package $120. Ge"
+        },
+        "window": {
+          "url": "https://ecoservicesau.com/",
+          "snippet": "l estate agent is not satisfied with any area, we will return and fix it for free within 72 hours. Do I need to provide cleaning supplies or equipment? No, our "
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "pugcleaning.com.au",
+      "name": "Pug Cleaning",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://pugcleaning.com.au/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://pugcleaning.com.au/",
+          "snippet": "Bond Cleaning Brisbane from $330 Pug Cleaning Home Bond Cleaning Commercial Contact Us Bond Cleaning Brisba"
+        },
+        "gst": null,
+        "addons": null,
+        "window": {
+          "url": "https://pugcleaning.com.au/",
+          "snippet": "y trained and experienced especially in bond cleaning. 7 Day Bond back Guarantee If a real estate agent is not satisfied with cleaning we will come back an"
+        },
+        "form14a": null,
+        "abn": {
+          "url": "https://pugcleaning.com.au/",
+          "snippet": ":00AM - 12:00PM Copyright © 2026. All rights reserved. ABN 43 648 652 484 Your Cookie Settings We use cookies to enable essential functionality on o"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "ozclean.com.au",
+      "name": "OzClean Brisbane",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://ozclean.com.au/",
+        "https://ozclean.com.au/services/bond-cleaning-services/",
+        "https://ozclean.com.au/terms-conditions/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": {
+          "url": "https://ozclean.com.au/terms-conditions/",
+          "snippet": "working days for bank clearing: Ozclean group pty ltd ABN:86613454078. By booking our service You are agreeing to our terms and conditions. SPEC"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "unibondexpertservices.com.au",
+      "name": "Unibond Expert Services",
+      "segment": "Local Multi-Service Brisbane Cleaners",
+      "checkedUrls": [
+        "https://unibondexpertservices.com.au/",
+        "https://unibondexpertservices.com.au/service/bond-cleaning-brisbane",
+        "https://unibondexpertservices.com.au/terms-&-conditions"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "7 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": false,
+      "evidence": {
+        "pricing": {
+          "url": "https://unibondexpertservices.com.au/",
+          "snippet": "on every bond clean. Bond cleaning prices in Brisbane Studio / 1 bed micro-apartment from $380 1 bed unit, 1 bath from $480 2 bed, 1 bath from $520 3 bed, 1 bat"
+        },
+        "gst": {
+          "url": "https://unibondexpertservices.com.au/",
+          "snippet": "andard oven included. 3 bed, 2 bath is $650 incl. GST. Prices exclude GST unless stated. 6+ bedrooms or 3+ bathrooms: free inspection. Get My Exact"
+        },
+        "addons": {
+          "url": "https://unibondexpertservices.com.au/",
+          "snippet": "m $650 5 bed, 1 bath from $800 Each extra bathroom $69 Carpet steam cleaning $99 first room, $20 each extra End of lease pest treatment $99 with a bond cle"
+        },
+        "window": {
+          "url": "https://unibondexpertservices.com.au/",
+          "snippet": "Bond Cleaning Brisbane | 7-Day Bond Back Guarantee | Unibond Contact info Email Us: unibondcleaning@gmail.com Calling Numbers"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "absolutedomestics.com.au",
+      "name": "Absolute Domestics",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://www.absolutedomestics.com.au/",
+        "https://www.absolutedomestics.com.au/services/end-of-lease-cleaning/",
+        "https://www.absolutedomestics.com.au/faqs/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.absolutedomestics.com.au/services/end-of-lease-cleaning/",
+          "snippet": "Book Now. Pay After the Clean Affordable Move Out and End of Lease Cleans Move Out/ End of Lease Clean $260* *for the first 3 hours Then $65 per hour thereafter"
+        },
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": {
+          "url": "https://www.absolutedomestics.com.au/faqs/",
+          "snippet": "nd billed by our related company, Clean Homes Pty Ltd (ABN 82 169 398 323), a registered NDIS provider (registration 4050021200). Because it is a re"
+        },
+        "publicLiability": {
+          "url": "https://www.absolutedomestics.com.au/",
+          "snippet": "is spotless Fully Insured for Your Peace of Mind $20M public liability plus accident coverage for your cleaner, keeping your home and family safe"
+        }
+      }
+    },
+    {
+      "domain": "jimscleaning.com.au",
+      "name": "Jims Cleaning",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://jimscleaning.com.au/",
+        "https://jimscleaning.com.au/service/home-and-office-cleaning/end-of-lease-cleaning-services/",
+        "https://jimscleaning.com.au/the-jims-group-work-guarantee/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "simplymaid.com.au",
+      "name": "Simply Maid",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://simplymaid.com.au/",
+        "https://simplymaid.com.au/services/end-of-lease-cleaning",
+        "https://simplymaid.com.au/pricing"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "24-48h",
+      "statesGuaranteeConditions": true,
+      "citesReiqOrRta": true,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://simplymaid.com.au/",
+          "snippet": "e grout, fans & window tracks Book a deep clean · $290 2 bed, 1 bath, every 4 weeks (from $329 for 1 bed, 1 bath, one-off) · Pay after your clean · free cancell"
+        },
+        "gst": {
+          "url": "https://simplymaid.com.au/",
+          "snippet": "Cleans start at $329 and End of Lease Cleans at $423. Prices include GST, supplies and the Care & Cover fee, and you see yours before you confirm."
+        },
+        "addons": {
+          "url": "https://simplymaid.com.au/services/end-of-lease-cleaning",
+          "snippet": "carpet steam cleaning is an extra. Extras you can add Wall Washing : $93 per room Garage Deep Clean : $139 Blind Cleaning : $23 per blind Balcony/P"
+        },
+        "window": {
+          "url": "https://simplymaid.com.au/",
+          "snippet": "ur clean Free cancellation up to 24h Care & Cover Free re-clean (report within 48 hours) · up to $10M liability cover Our cleaning advice, featured in MARTHA ST"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://simplymaid.com.au/",
+          "snippet": "e cancellation up to 24h Care & Cover, with up to $10M public liability cover New customers New customers: 10% off your first one-off clean, up to"
+        }
+      }
+    },
+    {
+      "domain": "austclean.com.au",
+      "name": "AustClean",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://austclean.com.au/",
+        "https://austclean.com.au/exterior-cleaning/faq/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "whizz.com.au",
+      "name": "Whizz",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://whizz.com.au/",
+        "https://whizz.com.au/service-location/end-of-lease-cleaning",
+        "https://whizz.com.au/info/terms-and-conditions"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": true,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": {
+          "url": "https://whizz.com.au/",
+          "snippet": "bs Book now Get the app © 2024 Whizz Technologies Ltd, ABN 12 603 191 813, All Rights Reserved. Terms & Conditions Privacy Policy Careers Reviews Si"
+        },
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "fantasticservicesgroup.com.au",
+      "name": "Fantastic Services Australia",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://fantasticservicesgroup.com.au/",
+        "https://fantasticservicesgroup.com.au/end-of-lease-cleaning/",
+        "https://fantasticservicesgroup.com.au/prices/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://fantasticservicesgroup.com.au/",
+          "snippet": "ce categories $89/year full membership Example saving: End of lease cleaning for a 3-bed property standard $485, Club price $425. That's $60 saved on a single b"
+        },
+        "gst": {
+          "url": "https://fantasticservicesgroup.com.au/end-of-lease-cleaning/",
+          "snippet": "lease service. Are they any hidden charges? All of the prices include GST, const of detergents and equipment. The only additional cost that might ap"
+        },
+        "addons": {
+          "url": "https://fantasticservicesgroup.com.au/",
+          "snippet": "leaning from $235 for a studio Gardening from $70/hour Pest control from $169 Handyman from $80/hour Waste removal from $120 Check prices & availability"
+        },
+        "window": {
+          "url": "https://fantasticservicesgroup.com.au/end-of-lease-cleaning/",
+          "snippet": "ugh cleaning service that gets your deposit back! Free 72-hour re-clean & same-day availability Fully insured vacate cleaners No hourly limits: mo"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://fantasticservicesgroup.com.au/",
+          "snippet": "✅ Included Limited or varies Depends on provider $20M public liability insurance ✅ Included where applicable Varies Varies Multiple services in one booking"
+        }
+      }
+    },
+    {
+      "domain": "callthecleaners.com.au",
+      "name": "Call The Cleaners",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://callthecleaners.com.au/",
+        "https://callthecleaners.com.au/sydney/end-of-lease-cleaning/",
+        "https://callthecleaners.com.au/cleaning-pricing/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "24-48h",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://callthecleaners.com.au/sydney/end-of-lease-cleaning/",
+          "snippet": "to cover specific cleaning needs. Property Size Price 1 Bedroom, 1 Bathroom $335.00 2 Bedroom, 1 Bathrooms $405.00 3 Bedrooms, 2 Bathrooms $510.00 4 Bedroo"
+        },
+        "gst": null,
+        "addons": {
+          "url": "https://callthecleaners.com.au/sydney/end-of-lease-cleaning/",
+          "snippet": "aning services in Sydney? + Yes, we offer professional carpet steam cleaning as an add-on service throughout Sydney. Our team uses commercial-grade equipment to"
+        },
+        "window": {
+          "url": "https://callthecleaners.com.au/",
+          "snippet": "mething or you are not satisfied with our work, please contact us within 24 hours of the service. Our team will return to the property and fix the problem a"
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    },
+    {
+      "domain": "calibrecleaning.com.au",
+      "name": "Calibre Cleaning",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://www.calibrecleaning.com.au/",
+        "https://www.calibrecleaning.com.au/end-of-lease-cleaning/",
+        "https://www.calibrecleaning.com.au/pricing/"
+      ],
+      "publishesFullBondPricing": true,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": false,
+      "disclosesGst": true,
+      "disclosesExcludedAddons": true,
+      "claimsBondGuarantee": true,
+      "statesRecleanWindow": true,
+      "recleanWindowBucket": "72h / 3 days",
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": true,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": {
+          "url": "https://www.calibrecleaning.com.au/",
+          "snippet": "Insured All Equipment and Supplies Provided Learn More End of Lease Clean From $339 Moving out? Let us take the stress out of your end-of-lease clean. Our exp"
+        },
+        "gst": {
+          "url": "https://www.calibrecleaning.com.au/pricing/",
+          "snippet": "Apartment 3 Bedrooms $198 Apartment 4 Bedrooms $220 * Prices include 10% GST Here's what's included Prices depend on number of bedrooms and studies in"
+        },
+        "addons": {
+          "url": "https://www.calibrecleaning.com.au/end-of-lease-cleaning/",
+          "snippet": "for touch-ups if needed. Is carpet cleaning included? Carpet steam cleaning is not included in the standard end of lease clean but can be added. Many leases req"
+        },
+        "window": {
+          "url": "https://www.calibrecleaning.com.au/end-of-lease-cleaning/",
+          "snippet": "perty manager identifies any issues with our clean, we return to fix them at no extra cost within 72 hours of the inspection. How far in advance should I book? "
+        },
+        "form14a": null,
+        "abn": null,
+        "publicLiability": {
+          "url": "https://www.calibrecleaning.com.au/pricing/",
+          "snippet": "fully insured and police checked. We carry $20 million public liability insurance for your peace of mind. How do I pay? We accept all major credit cards, de"
+        }
+      }
+    },
+    {
+      "domain": "viphomeservices.com.au",
+      "name": "VIP Home Services",
+      "segment": "National Franchises & Multi-City Platforms",
+      "checkedUrls": [
+        "https://viphomeservices.com.au/",
+        "https://viphomeservices.com.au/residential-services/end-of-lease-cleaning/"
+      ],
+      "publishesFullBondPricing": false,
+      "publishesTeaserPricingOnly": false,
+      "quoteOnly": true,
+      "disclosesGst": false,
+      "disclosesExcludedAddons": false,
+      "claimsBondGuarantee": false,
+      "statesRecleanWindow": false,
+      "recleanWindowBucket": null,
+      "statesGuaranteeConditions": false,
+      "citesReiqOrRta": false,
+      "citesForm14aExplicit": false,
+      "publishesAbn": false,
+      "explicitPublicLiability": false,
+      "mentionsInsured": true,
+      "evidence": {
+        "pricing": null,
+        "gst": null,
+        "addons": null,
+        "window": null,
+        "form14a": null,
+        "abn": null,
+        "publicLiability": null
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "domain": "clean4you.com.au",
+      "name": "Clean4You Brisbane",
+      "reason": "timeout"
+    },
+    {
+      "domain": "bondcleaningspecialist.com.au",
+      "name": "Bond Cleaning Specialist",
+      "reason": "HTTP 200, words=9, blocked=false, parked=false"
+    },
+    {
+      "domain": "bondcleaninginbrisbane.com.au",
+      "name": "Bond Cleaning in Brisbane",
+      "reason": "HTTP 500, words=29, blocked=false, parked=false"
+    },
+    {
+      "domain": "bbondcleaning.com.au",
+      "name": "B Bond Cleaning Brisbane",
+      "reason": "fetch failed"
+    },
+    {
+      "domain": "pnkcleaning.com.au",
+      "name": "PnK Cleaning Service",
+      "reason": "off-scope (brisbane=true, bond=false, broker=false)"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ theme:
   name: readthedocs
 nav:
   - Overview: index.md
+  - 2026 Empirical Studies (72 Cleaners & 44 Agencies): brisbane-2026-empirical-studies.md
   - 2026 Brisbane Bond Cleaning Prices: brisbane-bond-cleaning-prices-2026.md
   - QLD RTA Form 14a Exit Checklist: qld-rta-form-14a-checklist.md
   - Regional, Carpet & Oven Standards: brisbane-carpet-oven-handover-standards.md

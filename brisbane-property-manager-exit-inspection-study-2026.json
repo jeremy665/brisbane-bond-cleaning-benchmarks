@@ -1,0 +1,3327 @@
+{
+  "studyTitle": "2026 Brisbane Property Manager Exit Inspection & Bond Deduction Study",
+  "auditedAt": "2026-12-14T03:48:39.564Z",
+  "candidatesChecked": 47,
+  "includedAgencies": 44,
+  "excludedCount": 3,
+  "totals": {
+    "citesForm14a": 7,
+    "citesForm14aPct": 16,
+    "citesRta": 20,
+    "citesRtaPct": 45,
+    "genericChecklistWithoutForm14a": 37,
+    "genericChecklistWithoutForm14aPct": 84,
+    "carpetMentioned": 28,
+    "carpetMentionedPct": 64,
+    "carpetBlanketAllLeases": 8,
+    "carpetBlanketAllLeasesPct": 18,
+    "carpetConditionalOnly": 11,
+    "carpetConditionalOnlyPct": 25,
+    "carpetRecommendedAmbiguous": 9,
+    "carpetRecommendedAmbiguousPct": 20,
+    "carpetBlanketShareOfCarpetMentionersPct": 29,
+    "requiresPestFleaCert": 23,
+    "requiresPestFleaCertPct": 52,
+    "discloses3DayRule": 8,
+    "discloses3DayRulePct": 18,
+    "omits3DayRule": 36,
+    "omits3DayRulePct": 82,
+    "mentionsBondForm4": 5,
+    "mentionsBondForm4Pct": 11,
+    "promotesPreferredCleaner": 10,
+    "promotesPreferredCleanerPct": 23,
+    "notesOpenTenantChoice": 4,
+    "notesOpenTenantChoicePct": 9,
+    "requiresUtilitiesOn": 1,
+    "requiresUtilitiesOnPct": 2,
+    "mentionsFairWear": 24,
+    "mentionsFairWearPct": 55,
+    "pdfChecklistsCount": 22,
+    "pdfChecklistsPct": 50,
+    "failPoints": {
+      "ceilingFans": {
+        "count": 18,
+        "pct": 41
+      },
+      "acFilters": {
+        "count": 13,
+        "pct": 30
+      },
+      "rangehoodFilters": {
+        "count": 23,
+        "pct": 52
+      },
+      "windowTracks": {
+        "count": 17,
+        "pct": 39
+      },
+      "venetianBlinds": {
+        "count": 21,
+        "pct": 48
+      },
+      "garageOilCobwebs": {
+        "count": 22,
+        "pct": 50
+      },
+      "binWash": {
+        "count": 14,
+        "pct": 32
+      },
+      "wallSugarSoap": {
+        "count": 8,
+        "pct": 18
+      }
+    }
+  },
+  "segments": [
+    {
+      "segment": "Multi-Office Brisbane Groups",
+      "audited": 6,
+      "citesForm14a": 2,
+      "citesForm14aPct": 33,
+      "carpetMentioned": 2,
+      "carpetMentionedPct": 33,
+      "carpetBlanketAllLeases": 0,
+      "carpetBlanketAllLeasesPct": 0,
+      "carpetConditionalOnly": 1,
+      "carpetConditionalOnlyPct": 17,
+      "requiresPestFleaCert": 2,
+      "requiresPestFleaCertPct": 33,
+      "discloses3DayRule": 2,
+      "discloses3DayRulePct": 33,
+      "promotesPreferredCleaner": 1,
+      "promotesPreferredCleanerPct": 17,
+      "mentionsFairWear": 3,
+      "mentionsFairWearPct": 50
+    },
+    {
+      "segment": "Major Brisbane Franchise Offices",
+      "audited": 11,
+      "citesForm14a": 1,
+      "citesForm14aPct": 9,
+      "carpetMentioned": 10,
+      "carpetMentionedPct": 91,
+      "carpetBlanketAllLeases": 3,
+      "carpetBlanketAllLeasesPct": 27,
+      "carpetConditionalOnly": 3,
+      "carpetConditionalOnlyPct": 27,
+      "requiresPestFleaCert": 8,
+      "requiresPestFleaCertPct": 73,
+      "discloses3DayRule": 3,
+      "discloses3DayRulePct": 27,
+      "promotesPreferredCleaner": 3,
+      "promotesPreferredCleanerPct": 27,
+      "mentionsFairWear": 8,
+      "mentionsFairWearPct": 73
+    },
+    {
+      "segment": "Brisbane Independent PM Agencies",
+      "audited": 27,
+      "citesForm14a": 4,
+      "citesForm14aPct": 15,
+      "carpetMentioned": 16,
+      "carpetMentionedPct": 59,
+      "carpetBlanketAllLeases": 5,
+      "carpetBlanketAllLeasesPct": 19,
+      "carpetConditionalOnly": 7,
+      "carpetConditionalOnlyPct": 26,
+      "requiresPestFleaCert": 13,
+      "requiresPestFleaCertPct": 48,
+      "discloses3DayRule": 3,
+      "discloses3DayRulePct": 11,
+      "promotesPreferredCleaner": 6,
+      "promotesPreferredCleanerPct": 22,
+      "mentionsFairWear": 13,
+      "mentionsFairWearPct": 48
+    }
+  ],
+  "agencies": [
+    {
+      "domain": "eplace.com.au",
+      "name": "Place Estate Agents",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.eplace.com.au/lifestyle/things-to-consider-when-vacating-a-rental-property"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1367,
+      "checklistSignalCount": 7,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "that you will not be continuing the lease. According to the Residential Tenancies Authority, tenants are required to give at least 14 days' notice but there are also short",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "check in with your property manager and see if they have a list of recommended cleaners and make enquiries to get your place looking good as new! The week of When ever",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "the rental in the same condition it was in originally (less fair wear and tear); now is the perfect time to get out the cleaning products and focus on any sur"
+    },
+    {
+      "domain": "imageproperty.com.au",
+      "name": "Image Property",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://imageproperty.com.au/investor-tips/tenants-vacating-landlord-expectations/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 693,
+      "checklistSignalCount": 4,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "positionone.com.au",
+      "name": "Position One Property",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Inner South & Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.positionone.com.au/your-comprehensive-checklist-for-renters-moving-out/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1497,
+      "checklistSignalCount": 10,
+      "citesForm14a": true,
+      "form14aSnippet": "check cupboards, the garden, sheds, under beds… Complete a Form 14a (exit condition report - found here at the RTA website). This is your proof of",
+      "citesRta": true,
+      "rtaSnippet": "plete a Form 14a (exit condition report - found here at the RTA website). This is your proof of the condition of the property when you left. It",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "rpets and other floor coverings, The floor, Appliances like ceiling fans and light fittings, all of which are great dust collectors, Other often overloo"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "colour, repaint it in its original colour, Remove temporary wallpaper you've put up, Paint over or clean scuff marks caused by furniture hitting the walls. Update Utilities and Services Cancel any"
+        }
+      },
+      "failPointCount": 2,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "purposerealestate.com.au",
+      "name": "Purpose Real Estate",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://purposerealestate.com.au/wp-content/uploads/2022/01/Vacating-Schedule-cleaning-Guide.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1410,
+      "checklistSignalCount": 11,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": true,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Carpet cleaning equipment (you may want to hire a carpet cleaner to save time)",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ould now be removed for clear access to be able to clean carpets. If you have had pets at your property you are also required to V1 27.08.2021 - Jill Smith fumigate internally and externally.Do a final walk through and check all cleaning has b",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "ts V1 27.08.2021 - Jill Smith o dust fans o wipe outside of air conditioning units, clean filters o clean out any cupboards or wardrobes o dust and clean skirting boards o vacuum and wa"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "efrost freezer (if supplied) o Clean cooktop, grill o Clean rangehood including filter o Clean any exhaust fans o clean sink and taps (including descaling) o clean wi"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "Please ask your Property Manager if unsure. • How to Clean window tracks? Carefully run a toothbrush along the tracks to loosen the dirt. Vacuum with a"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "painted at your expense. • Check and clean all curtains and blinds are free of dirt, dust and marks. Venetian blinds need to be wiped clean slat b"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "red) Outside • Secateurs/pruning scissors • outdoor broom • cobweb remover • lawn mower & edge trimmer • Weed killer • Driveway & garage floor deg"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "lights are working, if not working replace with new bulbs o Clean rubbish bins Other • Move ALL your possessions from the property • Complete the Exit conditi"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": true,
+      "openChoiceSnippet": "ofessional bond cleaning service. If you are doing the bond clean yourself, it is a good idea to set a time frame so that you don't have too much cleaning",
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "livingherecushpartners.com.au",
+      "name": "Living Here Cush Partners",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Inner Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.livingherecushpartners.com.au/tenants/vacate-notice/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 775,
+      "checklistSignalCount": 8,
+      "citesForm14a": true,
+      "form14aSnippet": "ew Farm. Please email your Property Manager: Your completed Exit Condition Report (Form 14a) Any cleaning, carpet, and pest receipts A forwarding address is required from e",
+      "citesRta": true,
+      "rtaSnippet": "Intention to Leave (Form 13) to our office in line with the Residential Tenancies Authority (RTA) requirements. Once your notice is received, we'll confirm your vacate dat",
+      "citesExitReport": true,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Book professional bond cleaners, carpet cleaners, and pest control (if required under your lease).",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "g Checklist as a guide. Book professional bond cleaners, carpet cleaners, and pest control (if required under your lease). Don't forget \"easy-to-miss\" areas: ceiling fans",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "uired under your lease). Don't forget \"easy-to-miss\" areas: ceiling fans, light fittings, skirting boards, and behind appliances. The NBN box (if applic"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 1,
+      "discloses3DayRule": true,
+      "threeDaySnippet": ". Utilities Please leave electricity connected for at least three business days after vacating. This allows us to test all lights and appliances during the exi",
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": true,
+      "utilitiesSnippet": "ach out to your Property Manager directly. Utilities Please leave electricity connected for at least three business days after vacating. This allows us to test all lig",
+      "mentionsFairWear": true,
+      "fairWearSnippet": "in the same condition it was at the start of your tenancy, fair wear and tear excepted. Helpful tips: Use our Cleaning Checklist as a guide. Book professiona"
+    },
+    {
+      "domain": "atrealtysupport.com.au",
+      "name": "@realty Property Management QLD",
+      "segment": "Multi-Office Brisbane Groups",
+      "area": "Greater Brisbane & QLD",
+      "included": true,
+      "sourceUrls": [
+        "https://www.atrealtysupport.com.au/support/solutions/articles/14000164719-vacate-inspection"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1005,
+      "checklistSignalCount": 5,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "n at the start of the tenancy, less fair wear and tear. The RTA encourages parties to talk with each other if there are any issues with the vac",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "opy of the report to the tenant at their new address within three business days. Either the tenant or the property manager/owner submits a bond refund request.",
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "the same condition as when the tenant moved in, apart from fair wear and tear. You should take sufficient photos & note any required cleaning, damages, items"
+    },
+    {
+      "domain": "raywhitesunnybank.com.au",
+      "name": "Ray White Sunnybank",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Southside Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://rw-media.s3.amazonaws.com/residential-offices/wp-content/blogs.dir/sites/1103/2019/11/01140504/ENDT07-Cleaning-Checklist.docx_.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 455,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "Professional Carpet Cleaning and Pest Control receipt must be supplied on the date keys are returned GENERAL",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "the checklist to maximise your Bond refund. Professional Carpet Cleaning and Pest Control receipt must be supplied on the date keys are returned GENERAL ● ● ● ● ● ● ● ●",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. BATHROOM ● Clean all walls, floors, mirrors and win"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "RAL ● ● ● ● ● ● ● ● ● Vacuum and clean all sliding door and window tracks. Sweep or mop all non carpeted floors, removing any marks. Clean Carpets by reg"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "ttings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and nest"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "ns and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and nests. KITCHEN ● ● ● ● ● ● Clean inside and outside of all"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "any oil residue from concrete, pavers, paths, driveways. ● Empty Council bins and place bins out on footpath for next collection ● Close and lock garage door"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 5,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "raywhitesherwood.com.au",
+      "name": "Ray White Sherwood",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Western Suburbs",
+      "included": true,
+      "sourceUrls": [
+        "https://rw-media.s3.amazonaws.com/residential-offices/wp-content/blogs.dir/sites/1025/2018/11/22142416/Vacate_Clean-list-2018.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 704,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Carpets to be professionally cleaned and fumigate for fleas - by registered Pest Company, if pets were kept at Property.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ion Report allowing for fair wear and tear. If required, carpets are to be cleaned. Carpets to be professionally cleaned and fumigate for fleas - by registered Pest Company, if pets were kept at Property. Supply paid invoi",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "d around laundry tub, cabinets, shelves, drawers, tap ware. AIR-CONDITIONERS Clean all air conditioner units and filters. VERANDAH, DECKS, OUTDOOR AREAS Sweep and mop, clean railings, glass and lig"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. BATHROOM Clean all walls, floors, mirrors and win"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "g product. GENERAL Vacuum and clean all sliding doors and window tracks. Sweep and/or mop all non carpeted floors, removing any marks. Carpets are"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "ings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Clean in wardrobes, shelves, drawers and m"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "rawers and mirrored doors. Remove scuff marks. Remove all cobwebs and insect marks and nests. KITCHEN Clean inside and outside of all"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "l residue from concrete, pavers, paths, driveways. Ensure Council bins are empty OR place bins out on footpath for next collection Close and lock garage door,"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "CLEANING CHECKLIST And Preferred Supplier List This checklist may assist to maximise your Bond refund. To assist when cle",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "d on the original Residential Condition Report allowing for fair wear and tear. If required, carpets are to be cleaned. Carpets to be professionally cleaned"
+    },
+    {
+      "domain": "raywhitemansfield.com.au",
+      "name": "Ray White Mansfield",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Southside Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://rw-media.s3.amazonaws.com/residential-offices/wp-content/blogs.dir/sites/1410/2026/05/26121444/RayWhite-Mansfield-Vacating-Checklist-2.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 521,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Final Reminders Contact your utility provider to arrange a final electricity meter reading Cancel landline, internet, and pay TV subscriptions Redirect your mail with Australia Post Rent must be paid in full up to and in",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "obwebs removed from exterior eaves, ceilings, and awnings ☐ Pest Control If evidence of flea activity has been found at the property, professional flea treatment will be required. A copy of the pest control receipt must be submitte",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "aned and insect-free ☐ Floors and skirting boards cleaned ☐ Ceiling fans dusted (if applicable) ☐ Mirrors, including wardrobe mirrors, cleaned ☐ Exhaust"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "ing order ☐ Inventory items accounted for (if applicable) ☐ Air conditioner filters cleaned (if applicable) ☐ Kitchen Task Completed Oven and grill thoroughly clea"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "d Oven and grill thoroughly cleaned; drip trays degreased ☐ Range hood and filters cleaned (if applicable) ☐ Cupboards cleaned inside and out, including tops ☐ S"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "amaged drapes Dead insects in light fittings Unclean window/door tracks Chipped tiles If you need assistance or would like referrals to professional cl"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "nsure the following are completed: Task Completed Curtains, blinds, and window coverings cleaned or dry cleaned as required ☐ Insect screens remov"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "d ☐ Wall marks removed with appropriate cleaning products ☐ Cobwebs removed from ceilings, corners, and walls ☐ Light fittings cleaned and insect-f"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "your forwarding address to our office Areas NOT Considered Fair Wear and Tear Stains or damage to carpets Wall marks or holes (including inside wardrobes) To"
+    },
+    {
+      "domain": "propertycomplete.ljhooker.com.au",
+      "name": "LJ Hooker Property Complete",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Greater Brisbane South",
+      "included": true,
+      "sourceUrls": [
+        "https://propertycomplete.ljhooker.com.au/blog/tenant-tips-how-to-receive-a-full-bond-refund-at-the-end-of-your-tenancy"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 2332,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Attend to Any Special Lease Requirements Depending on your tenancy agreement, additional obligations may apply, such as: Carpet cleaning Pest treatment (particularly if pets were approved) Pool maintenance requirements I",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "additional obligations may apply, such as: Carpet cleaning Pest treatment (particularly if pets were approved) Pool maintenance requirements If you're unsure what applies to",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "hood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light fittings Skirting boards and doors Cupboards, drawers and wardrobes C"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "ion to: Kitchen appliances, including the oven, cooktop and rangehood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light f"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "he oven, cooktop and rangehood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light fittings Skirting boards and doors Cupboards"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "the keys, ensure: All personal belongings have been removed Rubbish bins have been emptied Storage areas, sheds and garages are cleared Mail has been redirected A final w"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "t may need attention before the final inspection. Remember, fair wear and tear is expected. However, tenants are responsible for leaving the property in a sim"
+    },
+    {
+      "domain": "harcourtssolutions.com.au",
+      "name": "Harcourts Solutions Brisbane",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "North & Inner West Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.harcourtssolutions.com.au/for-renters/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 2751,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "can lodge and pay the requested bond money directly to the RTA via the RTA's Bond Lodgement web service . The tenant and property owner/manage",
+      "citesExitReport": true,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Can you recommend a bond cleaner, carpet cleaner, pest controller, etc? Absolutely!",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "r pest control? Some owners may choose to have professional pest control carried out at their property annually. If you are keeping pets in the property, a special condition could be added to your tenancy agreement",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "perty need to be in when I leave? Same as the entry report, fair wear and tear excepted. What if I disagree with a bond deduction? Parties that disagree with"
+    },
+    {
+      "domain": "kingsberry.com.au",
+      "name": "Harcourts Kingsberry QLD",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Queensland",
+      "included": true,
+      "sourceUrls": [
+        "https://www.kingsberry.com.au/wp-content/uploads/2021/06/6.-Vacating-Guidelines.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 843,
+      "checklistSignalCount": 7,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "ies in Queensland. If you have any questions please contact RTA (Residential Tenancies Authority on 1300 366 311or www.rta.qld.gov.au AGENT PRO",
+      "citesExitReport": true,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "If time does not permit you to attend to the work required yourself then we can recommend Professional Companies who provide the following services: Cleaning Lawns, Gardens, Paths Carpet Cleaning Once the above has been",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "n with the Property Manager which is to be completed within 3 business days after you vacate. A date and time will be scheduled. We will try to accommodate",
+      "mentionsBondForm4": true,
+      "form4Snippet": "perty Manager reinspects the Premises and completes the RTA Form 4 - Bond Refund form for you to submit to the RTA. If the item remains unsatisfac",
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "mit you to attend to the work required yourself then we can recommend Professional Companies who provide the following services: Cleaning Lawns, Gardens, Paths Carpet Clean",
+      "notesOpenTenantChoice": true,
+      "openChoiceSnippet": "ou in cleaning the Property. If time does not permit you to attend to the work required yourself then we can recommend Professional Companies who provide the following services",
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ck to the way it was at the start of the tenancy except for fair wear and tear. TIPS TO OBTAIN A FULL BOND REFUND Refer to the Entry Condition Report provided"
+    },
+    {
+      "domain": "paddington.eldersrealestate.com.au",
+      "name": "Elders Real Estate Paddington",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Inner West Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://paddington.eldersrealestate.com.au/wp-content/uploads/sites/176/2018/06/Vacate-Cleaning-Checklist-for-Tenants.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 447,
+      "checklistSignalCount": 7,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "Clean carpets by registered Carpet Cleaner to Australian Standard.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "mop all non carpeted floors, removing any marks. ¨ Clean carpets by registered Carpet Cleaner to Australian Standard. Supply paid invoice copy. ¨ Fumigate for Fleas - by registered Pest Company, if pets were kept at property. Supply paid invoi",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "e and outside of oven, griller, doors, trays, racks, glass. Range hood exhaust and filter -filter can be removed and cleaned. Clean inside, outside and around laundry tub, cabin"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "checklist to maximise your bond refund General ¨ Vacuum all sliding door tracks and clean tracks. ¨ Sweep or mop all non carpeted floors, removing any marks. ¨"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "s of all doors, all other fittings etc ¨ Clean curtains and blinds. Refer to Agent for method advice. ¨ Remove all cobwebs and insect marks and ne"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "and blinds. Refer to Agent for method advice. ¨ Remove all cobwebs and insect marks and nests. ¨ Clean inside and outside of all cupboards and doo"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "d around laundry tub, cabinets, shelves, drawers, tap ware. Empty Council bins and place bins out on footpath for next collection. Return pool to condition as"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 5,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "emerald.eldersrealestate.com.au",
+      "name": "Elders Real Estate QLD (Vacate Pack)",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Queensland",
+      "included": true,
+      "sourceUrls": [
+        "https://emerald.eldersrealestate.com.au/wp-content/uploads/sites/86/2021/03/Vacate-Pack-2021.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1798,
+      "checklistSignalCount": 11,
+      "citesForm14a": true,
+      "form14aSnippet": "of the following requirements. Please find attached the RTA Form 14a - Exit Condition Report and suggested cleaners and final inspection guide. As p",
+      "citesRta": true,
+      "rtaSnippet": "you of the following requirements. Please find attached the RTA Form 14a - Exit Condition Report and suggested cleaners and final inspection gu",
+      "citesExitReport": true,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Yours sincerely, Wendy Thornberry Elders Real Estate Shop 2/97 Egerton Street, Emerald QLD 4720 Phone: (07) 4987 7779 Mobile: 0429 877 797 Fax: (07) 4987 7994 HANDING BACK YOUR RENTAL PREMISES Now you are moving out, it",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ally cleaned (this service is provided by Sunset Cleaning & Pest Control) Pest Control: receipt for fleas, for both external & internal treatment (receipt provided to agent) Kitchen: Oven cleaned,(using oven cleaner to remove baked on",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "leaner to remove baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine filters, toaster, microwave, dishwas"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "n: Oven cleaned,(using oven cleaner to remove baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine filters"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "eens to be removed carefully and hosed and brushed Windows, Windowsills and tracks to be vacuumed and cleaned Doors, door frames and tracks to be left clean and u"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "Windows: Glass, Screens, tracks cleaned inside and out and blinds & curtains inside. Garage& Shed: cleaned, including any oil/grease on floor, ro"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "to be removed from walls with sugar soap or similar product Cobwebs to be removed from ceiling cornices and walls All light fittings to be cleaned"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "ed, whipper snipped and all rubbish removed, gardens weeded Wheelie Bins: Empty & washed out thoroughly Lawns and garden beds: Lawns mowed and garden beds free of wee"
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "cks to be left clean and undamaged Marks to be removed from walls with sugar soap or similar product Cobwebs to be removed from ceiling cornices and walls All li"
+        }
+      },
+      "failPointCount": 8,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "premises. (2) The lessor or the lessor’s agent must, within 3 business days after receiving the copy of the report - (a) sign the copy; and (b) if the less",
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "find attached the RTA Form 14a - Exit Condition Report and suggested cleaners and final inspection guide. As per Standard Term 37 of the General Tenancy Agre",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "pon handover in the same condition it was found; except for fair wear and tear. Standard Term 38 requires that all keys are provided for the property upon han"
+    },
+    {
+      "domain": "curracountry.eldersrealestate.com.au",
+      "name": "Elders Curra Country (SEQ)",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "SEQ North",
+      "included": true,
+      "sourceUrls": [
+        "https://curracountry.eldersrealestate.com.au/wp-content/uploads/sites/74/2020/06/Vacate-Checklist.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 829,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "CARPETS Carpets are to be professionally cleaned and a receipt produced to our office with the return of the keys.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "tored in the garage at the time of vacating (if applicable) PEST CONTROL If pets have been kept on the premises, then you must have the property professionally",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "removed from ceiling cornices & walls All light fittings & ceiling fans to be cleaned & free from insects All floors & skirting boards to be washed Cle"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "be cleaned. Drip trays & glass to be cleaned of all grease Rangehood to be cleaned, including the filters (where applicable) Sink taps & disposal unit (if applicable) to be cleaned & p"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "d or brushed to remove dirt / dust (if applicable) Windows, windowsills and tracks to be cleaned thoroughly - glass to be streak-free Doors & doorframes to be lef"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "& undamaged Marks to be removed from walls with sugar soap Cobwebs to be removed from ceiling cornices & walls All light fittings & ceiling fans t"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "rement to be left in the gardens or around the property All garbage bins to be reasonably clean and either emptied or left roadside for rubbish collection Driveways, carports, garages and any co"
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "rames to be left clean & undamaged Marks to be removed from walls with sugar soap Cobwebs to be removed from ceiling cornices & walls All light fittings & ceilin"
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "sbfn.com.au",
+      "name": "South Brisbane First National",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Inner South Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.sbfn.com.au/pages/real-estate/sbfn-com-au-vacating-your-rental-property"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1188,
+      "checklistSignalCount": 7,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "Property Management Team on 07 4669 1790&#160; or call the RTA (Residential Tenancies Authority on 1300 366 311 or www.rta.qld.gov.au. The Key",
+      "citesExitReport": true,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "We will provide you with a Vacate information email which explains the procedure and what your obligations are to finalize your tenancy.&#160; If time does not permit you to attend to the work required yourself then we c",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "Property Manager will complete the vacate inspection within 3 business days after you vacate.&#160; Please ensure you have given our Agency the best contac",
+      "mentionsBondForm4": true,
+      "form4Snippet": "nager will reinspect the property and complete&#160;the RTA Form 4 - Bond Refund or provide you with the form for you to submit to the RTA. If any",
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": true,
+      "openChoiceSnippet": "finalize your tenancy.&#160; If time does not permit you to attend to the work required yourself then we can help by recommending professional companies who can provide service",
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "k to the way it was at the start of the tenancy (except for fair wear and tear). Tips to help you obtain a full bond refund: Start by referring to your&#160;"
+    },
+    {
+      "domain": "rentals.professionals.com.au",
+      "name": "Professionals Rentals QLD",
+      "segment": "Major Brisbane Franchise Offices",
+      "area": "Greater Brisbane & QLD",
+      "included": true,
+      "sourceUrls": [
+        "https://rentals.professionals.com.au/tenants/moving-out/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 713,
+      "checklistSignalCount": 3,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "over the property to the owner as it was given to you given fair wear and tear. The condition report helps the Property Manager compare the property when you"
+    },
+    {
+      "domain": "metrocityrealty.com.au",
+      "name": "Metrocity Realty",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "West End & Inner South",
+      "included": true,
+      "sourceUrls": [
+        "https://metrocityrealty.com.au/faq.php",
+        "https://metrocityrealty.com.au/pdf/Tenant-Vacate-Pack.pdf"
+      ],
+      "sourceKinds": [
+        "html",
+        "pdf"
+      ],
+      "wordCount": 2187,
+      "checklistSignalCount": 11,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "s How do I get my bond back? Bonds are held in trust by the Residential Tenancies Authority by Qld. Once the property manager is satisfied with the exit condition of the p",
+      "citesExitReport": true,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "Items that are often forgotten during the busy time of moving are: Ensuring professional steam cleaning of carpets Cleaning of ovens, grillers, hotplates and exhausts Cleaning of ceiling fans, light fittings and air cond",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "mop all non carpeted floors, removing any marks. Clean Carpets by registered Carpet Cleaner to Australian Standard. Supply paid invoice copy. Fumigate for Fleas - by registered Pest Company, if pets were kept at property. Supply paid invoi",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "ning of ovens, grillers, hotplates and exhausts Cleaning of ceiling fans, light fittings and air conditioning vents Cleaning of windows, window tracks a"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "s and exhausts Cleaning of ceiling fans, light fittings and air conditioning vents Cleaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. Dishwasher - wipe over internal door, remove debris"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "ht fittings and air conditioning vents Cleaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out Mowing and edging of lawns We"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "ings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and ne"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "leaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out Mowing and edging of lawns Weeding of gardens Removal of rubbis"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "any oil residue from concrete, pavers, paths, driveways. Empty Council bins and place bins out on footpath for next collection Close and lock garage door"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 7,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "have been restored to the original condition (allowing for fair wear and tear) and all outstanding monies have been paid (or deducted from the bond), the bon"
+    },
+    {
+      "domain": "patbarrettrealty.com.au",
+      "name": "Pat Barrett Realty",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Bayside & Redlands",
+      "included": true,
+      "sourceUrls": [
+        "https://www.patbarrettrealty.com.au/assets/Tenant%20Vacate%20Checklist%202023.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1063,
+      "checklistSignalCount": 11,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": true,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "We are happy to recommend the names of professional carpet cleaners, pest control and cleaners who are familiar with the standard of this office.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "urn. We are happy to recommend the names of professional carpet cleaners, pest control and cleaners who are familiar with the standard of this office. Please re-check",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "All switches & power points should be dust and mark free • Ceiling Fans: Fans blades & body should be cleaned top and bottom • Clothes Dryer: (where ap"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "eaning. (Mr Muscle or Selleys are recommended products ). • Rangehood: Filters to be removed and cleaned, external surfaces to be cleaned and grease removed."
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "ding Doors: Glass to be cleaned inside and out (if lowset). Window tracks and door tracks cleaned. Flyscreens and window sills cleaned. (Screens are usua"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "from top to bottom (sugar soap is effective) • Verticals & Venetian Blinds, Curtains or Drapes: These must be left clean. Venetians dusted, curtains and d"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "las & Garages: Floors should be swept or washed, grease and oil marks removed and garage doors hosed down (be careful not to wet remote mechanisms if"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "rty • Rubbish: All personal rubbish must be removed and the wheelie bins washed • Pets: Where a pet has been kept on the premises at any time during your ten"
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "essure hosing of mesh is acceptable also. • Walls: Marks on walls removed and grubby walls should be washed from top to bottom (sugar soap is effective) • Verticals & Venetian Blinds, Curtains or Drapes: These must be"
+        }
+      },
+      "failPointCount": 7,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "standards when approving your Bond return. We are happy to recommend the names of professional carpet cleaners, pest control and cleaners who are familiar with the standard of this office. P",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "allaboutre.com.au",
+      "name": "All About Real Estate QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.allaboutre.com.au/vacate-cleaning-guide"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 588,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Clean wardrobes, shelves, and storage areas Dust surfaces, fans, and light fixtures Wipe skirting boards and window sills Vacuum carpets and mop hard floors Clean internal windows and mirrors Carpet steam cleaning may be",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "have been removed Arrange professional services such as carpet cleaning or pest control if required under your lease Following this guide will help ensure your propert",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "d residue can build up over time. Clean oven, stovetop, and rangehood (including filters) Wipe down splashbacks, benches, and countertops Clean sink, taps, and remove"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "weep or mop hard floors Clean windows internally, including tracks and sills These areas are commonly inspected by property managers during final inspection"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "ean skirting boards, doors, door frames, and handles Remove cobwebs from ceilings and corners Clean light switches, power points, and light fitting"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 3,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "similar condition to when you first moved in (allowing for fair wear and tear). A thorough vacate clean helps avoid delays or additional cleaning requests du"
+    },
+    {
+      "domain": "brisbanepropertymarket.com",
+      "name": "Brisbane Property Market",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.brisbanepropertymarket.com/wp-content/uploads/2024/05/ENDT07-Q-Cleaning-Checklist-and-Preferred-Supplier-List.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1029,
+      "checklistSignalCount": 11,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": true,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "Carpets are to be steam cleaned. A receipt for our records is required.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "Springfield Lakes, Forest Lake, Redbank Plains: True Blu Carpet & Pest - 0413 795 078 - Bayside, Redlands, Gold Coast North & Logan: Electrodry - Ron 0418 720 939 PEST CONTROL • A Full pest control - internally and externally was done on your entry and re",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "ornices & walls and all outdoors areas All light fittings & ceiling fans to be cleaned and free from insects with working light globes. Bulbs to be corr"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "hroughout the property to be cleaned Air vents to be dusted Air conditioner filters to be cleaned or replaced Venetians to be washed thoroughly All verticals spot"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "er is to be cleaned. Drip trays to be cleaned of all grease Range hood to be cleaned including the filters and the light must be working All cupboards to be cleaned inside and out (don’"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "rushed carefully to remove dirt/dust Windows, window sills, window tracks and fly screens to be cleaned thoroughly. Tracks are to be wiped out with a wet"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "nd garage. Smaller marks to be removed with a magic eraser. Cobwebs to be removed from ceiling cornices & walls and all outdoors areas All light fi"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "ed. Doors and doorframes to be left clean and undamaged All Walls to be washed down with a non-abrasive cleaner. Please do not remove existing hooks from walls and"
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "pmbl.com.au",
+      "name": "Property Management Brisbane Local (PMBL)",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://pmbl.com.au/vacate-cleaning-list/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 806,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "d drawers. Kitchen Oven and Stovetop: Clean oven, stovetop, range hood, and exhaust fan thoroughly (remove grease and residue). Sink and Taps: Clean a"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "nts and Light Switches: Wipe down all switches and outlets. Blinds and Curtains: Clean blinds and wash curtains or have them dry-cleaned - if reco"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "Wash all walls and ceilings. Remove all marks, smudges, and cobwebs. Floors: Vacuum and mop hard floors-professionally clean carpets (if required)."
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 3,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "baileux.com.au",
+      "name": "Baileux Real Estate QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Queensland",
+      "included": true,
+      "sourceUrls": [
+        "https://www.baileux.com.au/2021/05/the-bond-clean-checklist/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1046,
+      "checklistSignalCount": 9,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "In Mackay, one company you can rely on to do everything on your bond clean checklist - from cleaning to yard maintenance to carpet cleaning and pest control - is Budget Guys.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ny faeces, pick up any mess and repair any damage caused by pets. If required as part of your tenancy, have a flea and pest control spray done. Garage/carport: remove any cobwebs, clean off any oil marks, hose d",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "and exhaust: wipe off any dust that has accumulated on the ceiling fan blades. Wipe dust off exhaust fans. Clean any fan switches/remotes. Windows and"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": ": wipe out all cupboards and draws inside and out. Oven and range hood: clean racks, oven, stovetop and range hood. Make sure the oven, oven door and"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "the glass inside and out. Replace fly screens and clean any blinds. Ledges: wipe down any ledges inside such as the top of cupboards, window and d"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "help you. The bond clean checklist: Interior Walls: remove cobwebs, scrub off any marks and wipe down all walls. If there are any dents or holes t"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "hugoalexander.com.au",
+      "name": "Hugo Alexander Property Group",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Inner Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://hugoalexander.com.au/the-difference-between-a-good-bond-clean-and-a-bad-bond-clean-2/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1052,
+      "checklistSignalCount": 6,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "We also connect landlords and tenants with trusted experts who can assist with carpet cleaning, pest treatments, gardening, repairs and other work that may be required before a property is handed back or prepared for its",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "ing floors, skirting boards, windows, cupboards, wardrobes, ceiling fans, bathrooms, kitchens, balconies and garages. Commonly missed areas include: ove"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "s include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards; light switches and door fr"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "and garages. Commonly missed areas include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards; light switches and door f"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "nly missed areas include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards;"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "appropriate condition at the end of a tenancy, allowing for fair wear and tear. A good bond clean covers the entire property, including floors, skirting board"
+    },
+    {
+      "domain": "rentstar.com.au",
+      "name": "RentStar Brisbane",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://rentstar.syd1.digitaloceanspaces.com/wp-content/uploads/2024/06/19150919/Rent-Star-Vacating-Information-Sheet.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1270,
+      "checklistSignalCount": 7,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "amount, our Agency will submit the Bond Refund Form to the RTA and they will pay the agreed amount by direct deposit into your nominated bank",
+      "citesExitReport": true,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "These might include having carpets professionally steam cleaned or having pest fumigation if you have been permitted to keep pets at the Property.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "t at the end of your Tenancy. These might include having carpets professionally steam cleaned or having pest fumigation if you have been permitted to keep pets at the Property. Once agreement is r",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "Property Manager will complete the final inspection within 3 business days of your Vacate date. If you are attending the inspection it is a good idea to t",
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "ually within 2 business day of processing the Refund Form). Recommended contractors The Contractors recommended by Rent Star are provided below to avoid a dispute",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ck in the same state as it was when you moved in excluding ‘fair wear and tear’. Whilst fair wear and tear is not defined in the Act, an accepted definition i"
+    },
+    {
+      "domain": "calibrerealestate.com.au",
+      "name": "Calibre Real Estate Brisbane",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Inner West Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.calibrerealestate.com.au/renting/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 2335,
+      "checklistSignalCount": 5,
+      "citesForm14a": true,
+      "form14aSnippet": "wner ending a tenancy gives a Notice to leave (Form 12). An Exit condition report (Form 14a) is completed when you move out, and is compared against the Entry condition rep",
+      "citesRta": true,
+      "rtaSnippet": "ost often need to know, in plain English, with links to the Residential Tenancies Authority for the detail. The Residential Tenancies Authority (RTA) is the Queensland Gov",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "y coverings on windows in bedrooms and other private areas. Blinds, curtains, tinting or frosting all qualify. Serviced by plumbing and drainage a"
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 1,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": true,
+      "form4Snippet": "agency. At the end of the tenancy, either party can lodge a Refund of rental bond (Form 4). Where everyone agrees and signs, the refund is straightforward. If a",
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "silverdownesrealty.com.au",
+      "name": "Silver Downes Realty",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://app-spoke-sites-au.s3.amazonaws.com/uploads/sites/76/2025/10/Tenant-Vacate-Letter.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 347,
+      "checklistSignalCount": 9,
+      "citesForm14a": true,
+      "form14aSnippet": "on time along with the completed Exit Condition Report (RTA Form 14a) which you can find on the RTA Website (www.rta.qld.gov.au) Bond Cleaning, Carp",
+      "citesRta": true,
+      "rtaSnippet": "in on time along with the completed Exit Condition Report (RTA Form 14a) which you can find on the RTA Website (www.rta.qld.gov.au) Bond Clean",
+      "citesExitReport": true,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Please attend to the carpet cleaning. If pets have attended the property a professional flea control is required with a receipt supplied.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "d on the RTA Website (www.rta.qld.gov.au) Bond Cleaning, Carpet Cleaning & Pest Control Maintenance Gardening Suncoast Maintenance Services Contact: Les Potter Tel: 04",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "ted, all lightbulbs are working including the lights in the rangehood. 4. Please ensure lawns are mowed, edged and gardens weeded, no earlier than 24"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "sure council bins are emptied and cleaned. 7. Please ensure blinds and curtains have been cleaned or dry-cleaned, garages swept and mopped, includ"
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "ntrol is required with a receipt supplied. 6. Please ensure council bins are emptied and cleaned. 7. Please ensure blinds and curtains have been cleaned or dry-cleaned, garag"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 3,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": ". Minimum 2 Weeks Written Notice is required 2. Book in our preferred cleaner to maximise your Bond Return • To maximise your chances of getting your full bo",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "crownerealestate.com.au",
+      "name": "Crowne Real Estate",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Ipswich & Greater Brisbane West",
+      "included": true,
+      "sourceUrls": [
+        "https://www.crownerealestate.com.au/wp-content/uploads/2016/09/Form-13-Vacate-Checklist.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1044,
+      "checklistSignalCount": 9,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "mum notice periods apply - see overleaf) Do not send to the RTA-give this form to the lessor/agent, keep a copy for your records. Level 23, 179",
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "All floors must be clean and stains removed Carpets professionally steam cleaned All tiled and timber floors mopped Skirting boards wiped clean of dust and grime throughout All windows and sliding doors cleaned inside an",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "racks in grass - new turf All dog holes filled and returfed Pest control to be professionally carried out - Fleas",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "o remove any marks left behind.(including garage) Clean all ceiling fans. Clean air conditioner and filters. Clean all light fittings inside and out to"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "eft behind.(including garage) Clean all ceiling fans. Clean air conditioner and filters. Clean all light fittings inside and out to remove dust and dead bugs. All light bulbs"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "uding oven trays and racks) Clean and degrease exhaust fans/range hood free from oil and grease residue. Clean all wardrobes inside and out including"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "ndows and sliding doors cleaned inside and outside Window / sliding door tracks cleaned free of bugs and dirt Window ledges and frames wiped over All window co"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "All window covering to be vacuumed to remove dust and webs. Venetian blinds to be dusted and wiped clean Curtains cleaned (do not wash without prior approv"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "ing All garbage bins empty - gurney out Remove all external cobwebs All lawns mowed, gardens tidy and weed free, edges trimmed and if necessary wee"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "nd decks. Hose concrete patio Gurney eves and guttering All garbage bins empty - gurney out Remove all external cobwebs All lawns mowed, gardens tidy and weed"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 7,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "s it was received at the commencement of the tenancy albeit fair wear and tear. Having the property ready to inspect will assist a speedy return of your bond."
+    },
+    {
+      "domain": "cpqld.com.au",
+      "name": "CP QLD Property",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & QLD",
+      "included": true,
+      "sourceUrls": [
+        "https://www.cpqld.com.au/notice-to-vacate/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 382,
+      "checklistSignalCount": 5,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "nts, common deductions, dispute resolution process. Link to RTA information. Exit Inspection Checklist Cleaning requirements, repairs needed, g",
+      "citesExitReport": false,
+      "carpetMode": "recommended_or_ambiguous",
+      "carpetMentioned": true,
+      "carpetSnippet": "Exit Inspection Checklist Cleaning requirements, repairs needed, garden maintenance, carpet cleaning, removal of alterations.",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "matterproperty.homes",
+      "name": "Matter Property Brisbane",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.matterproperty.homes/wp-content/uploads/2021/04/Matter-Property-Vacating-Tenant-Checklist.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1351,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "You are required to have all cleaning including curtains, pest control treatments, carpet, furniture, mattress steam cleaning, yard maintenance including any repairs to your sprinkler system, swimming pool cleaning and c",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "bell - 0499 996 006 OR Mount Isa Cleaning - 0447 633 371 CARPET CLEANING: Western Commercial Carpet Cleaning - 0427 645 622 PEST CONTROL: Licenced Pest Managers - 0457 230 901 YARD MAINTENANCE: Mount Isa Yard Mainten",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "and dust: To be removed inside and outside of the property Air conditioners: All filters to be removed and cleaned, outside of units to be wiped down, all remote controls to be left functional"
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "witches, phone and tv ports to be cleaned Window dressings: Blinds all to be dusted, curtains etc. to be washed, ironed, and rehung Walls, Ceiling"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "in compensation being taken towards repairs from the bond. Cobwebs and dust: To be removed inside and outside of the property Air conditioners: Al"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "nted belongings and rubbish to be removed from the property Wheelie bin to be emptied and returned to the yard Walls and Doors: External walls, doors, and security s"
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "centrepointrealty.com.au",
+      "name": "Centrepoint Realty QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://www.centrepointrealty.com.au/wp-content/uploads/2021/09/Centrepoint-Realty-Tenant-Vacating-C-List.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 514,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "Have all carpets professionally cleaned. Provide receipt to our office.",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "l globes are intact and working. Clean all exhaust fans and air conditioning vents and covers. Clean filters in split system air conditioning units. Remove cobwebs inside and out of the p"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "drawers and cupboards inside and out, clean handles. Clean range hood and filters. Ensure globes are present and working. Bathrooms and Laundry... Clean glass s"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "Clean all curtains, verticals and venetians. Check that all vertical blind weights and chains are intact and that blind cords are untangled. Wipe over all"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "lean filters in split system air conditioning units. Remove cobwebs inside and out of the property. Repair any chips to walls and frames. Kitchen.."
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "worthrealestate.com.au",
+      "name": "Worth Real Estate",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "North West Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://worthrealestate.com.au/end-of-tenancy-cleaning-queensland/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 2916,
+      "checklistSignalCount": 9,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "n it was in at the start, excluding fair wear and tear. The RTA's guidance on cleaning when vacating also makes it clear that tenants can clean",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "s, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside cupboards and the build-up around taps and drains are"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "ce the standard recorded several years earlier. Oven racks, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside c"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "orded several years earlier. Oven racks, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside cupboards and the"
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 3,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "of cases, that's not why most property managers maintain a list of preferred cleaners. Usually it's much less exciting: we've used them before, we know the standard",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "le, in the same condition it was in at the start, excluding fair wear and tear. The RTA's guidance on cleaning when vacating also makes it clear that tenants"
+    },
+    {
+      "domain": "championsinrealestate.com.au",
+      "name": "Champions In Real Estate",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Brisbane South & Logan",
+      "included": true,
+      "sourceUrls": [
+        "https://www.rta.qld.gov.au/forms-resources/forms/forms-for-general-tenancies/notice-of-intention-to-leave-form-13"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 1097,
+      "checklistSignalCount": 3,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "Notice of intention to leave (Form 13) | Residential Tenancies Authority Skip to main content Languages English Tiếng Việt español عربى ਪੰਜਾਬੀ 日本語 简体中文",
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": true,
+      "form4Snippet": "español عربى ਪੰਜਾਬੀ 日本語 简体中文 繁體中文 한국어 Secondary navigation RTA Web Services Compliance & enforcement Disputes About us News Contact Residential Tenancies A",
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "leottaco.au",
+      "name": "Leotta & Co Property QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & QLD",
+      "included": true,
+      "sourceUrls": [
+        "https://www.leottaco.au/knowledge-centre/what-happens-after-tenant-returns-keys-queensland"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 2846,
+      "checklistSignalCount": 5,
+      "citesForm14a": true,
+      "form14aSnippet": "the keys, remotes and other access devices and completes an Exit condition report (Form 14a) , recording the property's condition as it's handed back. The RTA suggests the",
+      "citesRta": true,
+      "rtaSnippet": "es before the next tenancy, and the bond refund through the Residential Tenancies Authority (RTA). The property is compared with its condition at the start of the tenancy,",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "ations and signs it, then sends a copy to the tenant within three business days. The RTA's exit condition report guide sets out the process, and the signed rep",
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ith its condition at the start of the tenancy, allowing for fair wear and tear, and any bond claim must be backed by evidence given to the tenant within 14 da"
+    },
+    {
+      "domain": "wattrealty.com.au",
+      "name": "Watt Realty",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "North Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://wattrealty.com.au/6-tips-to-make-sure-you-get-your-bond-back-every-time/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 932,
+      "checklistSignalCount": 2,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "ure your landlord or rental agent lodges your bond with the RTA within 10 days of receipt. Complete an Entry Condition Form and submit it with",
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ecutive Penny Carr recently told news.com.au disputes about fair wear and tear, repairs and cleaning were the most common reasons renters lost bond money at t"
+    },
+    {
+      "domain": "ppmanagers.com.au",
+      "name": "Personal Property Managers Brisbane",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane",
+      "included": true,
+      "sourceUrls": [
+        "https://www.ppmanagers.com.au/tenants/tenant-resources/vacating-information/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 695,
+      "checklistSignalCount": 2,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ntal property in the same state you moved in - minus &#8216;fair wear and tear'. There will be lots of cleaning and perhaps some minor repairs to be done befo"
+    },
+    {
+      "domain": "rentmpm.com.au",
+      "name": "MPM Property Management (SEQ)",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://www.rentmpm.com.au/wp-content/uploads/2026/10/A-Tenants-Vacate-Guide.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1596,
+      "checklistSignalCount": 7,
+      "citesForm14a": true,
+      "form14aSnippet": "d maintenance expectations, the key-return process and your Exit Condition Report (Form 14a). You must still provide the appropriate written notice, even if you intend to l",
+      "citesRta": true,
+      "rtaSnippet": "your circumstances before submitting your notice. Read the RTA’s information about Notice of Intention to Leave - Form 13 and reletting costs.",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ase use your Vacate Pack as your room-by-room checklist. 4. Pets, Tick and Flea Treatment If you kept pets at the property, a pest treatment is required under",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "on it was in at the beginning of your tenancy, allowing for fair wear and tear. Your original Entry Condition Report and entry photographs are important refer"
+    },
+    {
+      "domain": "rentalpropertynetwork.com.au",
+      "name": "Rental Property Network",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & QLD",
+      "included": true,
+      "sourceUrls": [
+        "https://www.rentalpropertynetwork.com.au/wp-content/uploads/2021/10/Final-Inspection-Cleaning-Guide.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 1114,
+      "checklistSignalCount": 9,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "items must be replaced at Tenant's cost as per your lease. PEST CONTROL: • If you have had pets at the property please refer to your Pet Lease signed at commencement of tenancy. The property muse be returned free fro",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "LL ROOMS: • • • • • • • • • • • • • • • • All exhaust fans, ceiling fans and air conditioner vents are to be thoroughly cleaned. Venetian and Vertical b"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "• • • • • • • • • • • • All exhaust fans, ceiling fans and air conditioner vents are to be thoroughly cleaned. Venetian and Vertical blinds to be wiped down thoroughly. All strings to be"
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "and hosed or brushed down to remove dirt and dust. Windows, window tracks and ledges are to be thoroughly cleaned. Doors and door frames to be left clean"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "onditioner vents are to be thoroughly cleaned. Venetian and Vertical blinds to be wiped down thoroughly. All strings to be attached and secure. All curtain"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "aned. Doors and door frames to be left clean and undamaged. Cobwebs to be removed from ceiling cornices and walls. If there are marks on walls thes"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "undamaged. Cobwebs to be removed from ceiling cornices and walls. If there are marks on walls these should be cleaned off with sugar soap or magic sponges. All light fittings to be cleaned and free from insects. All m"
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "thatpmg.com.au",
+      "name": "That Property Management Group",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://www.thatpmg.com.au/final-inspection-guide"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 344,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "th the property to be returned to original positions. Clean venetian blinds and wash curtains. All garbage, bottles and rubbish to be removed from the prem"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "ses. The garage and/or storeroom to be cleaned out, free of cobwebs and grease marks removed from car space/garage. Bathrooms to be thoroughly clea"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 2,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "estproperty.com.au",
+      "name": "EST Property",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://www.estproperty.com.au/template/6372e2da/pdf/Vacate_Information.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 960,
+      "checklistSignalCount": 9,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "blanket_all_leases",
+      "carpetMentioned": true,
+      "carpetSnippet": "CARPETS Carpets are to be professionally cleaned and a receipt given to our office with the return of keys/remotes and gym swipe passes (if applicable).",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "ir vent for heating system to be clean and free of dust. If pets have been kept on the premises, then you must have the property professionally pest controlled for fleas and a receipt produced to our office. CARPETS Carpets are to be professionally",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "cable) to be cleaned with commercial tile grout cleaner All ceiling fans to be cleaned and free of dust. Clean and polish all mirrors including wardrobe"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "ase. Cook top including burners to be cleaned and polished. Range hood to be cleaned including filters. All cupboards to be cleaned inside and out (don’t forget the tops of cupboard"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "ean and polish all mirrors including wardrobe door mirrors. Venetian blinds/vertical blinds to be cleaned on both sides and free of dust. Drapes/blinds to"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "hed. GENERAL - all rooms Air vents to be dusted and free of cobwebs. Windows to be cleaned inside and out. Fly screens to be removed carefully and"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "should they not meet professional standard of cleanliness. RUBBISH BINS All rubbish, recycle and gardening bins are to be left empty and clean. Please note rubbish removal will incur a charge. OUTSIDE AREA Lawns"
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "es and power points to be cleaned. Marks to be removed from walls. Note - use sugar soap only. All light fittings to be cleaned and free from insects. Bulbs to be repla"
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "propertypeople.net.au",
+      "name": "Property People Realty",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://propertypeople.net.au/wp-content/uploads/2021/05/Cleaning-Guide-for-Final-Inspection.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 478,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Inside Areas GENERAL If the carpets are dirty, these should be professionally cleaned and receipt supplied All hard floors (floorboards, polished concrete, tiles, vinyl) to be swept and washed - we advise against using a",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "ws, sills and tracks cleaned and le free of dust and debris Ceiling fan blades cleaned (if applicable) Fireplace / woodburner to be cleared of ash and"
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "ays and hot plates Splashbacks cleaned Exhaust fan covers / Rangehood cleaned Dishwasher cleaned including filter cleared and door le ajar Waste disposal emptied Sinks and drain board cleaned A"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "h incidence of damage occurring Drapes / Curtains, Nets and Blinds to be removed, gently cleaned and re-hung (if possible, without damage) Light s"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "Driveway and Paving to be swept and le free of debris. Any oil stains are to be removed Cobwebs removed from eaves, external light fittings, carports"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 4,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": false,
+      "fairWearSnippet": null
+    },
+    {
+      "domain": "spheregoldcoast.com.au",
+      "name": "Sphere Property (SEQ)",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "SEQ South",
+      "included": true,
+      "sourceUrls": [
+        "https://www.spheregoldcoast.com.au/wp-content/uploads/2014/07/Vacate-Guildlines.pdf"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 779,
+      "checklistSignalCount": 5,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": true,
+      "rtaSnippet": "ies in Queensland. If you have any questions please contact RTA (Residential Tenancies Authority on 1300 366 311 or www.rta.qld.gov.au AGENT PR",
+      "citesExitReport": true,
+      "carpetMode": "not_mentioned",
+      "carpetMentioned": false,
+      "carpetSnippet": null,
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": false,
+          "snippet": null
+        },
+        "acFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "rangehoodFilters": {
+          "hit": false,
+          "snippet": null
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": false,
+          "snippet": null
+        },
+        "garageOilCobwebs": {
+          "hit": false,
+          "snippet": null
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 0,
+      "discloses3DayRule": true,
+      "threeDaySnippet": "ENDT21 V5.0 VACATE INSPECTION This will be completed within 3 business days after you vacate (keys and Green Box returned). Please ensure you give our Agen",
+      "mentionsBondForm4": true,
+      "form4Snippet": "perty Manager reinspects the Premises and completes the RTA Form 4 - Bond Refund form to submit to the RTA. If the item remains unsatisfactory, or",
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "mit you to attend to the work required yourself then we can recommend Professional Companies who provide the services you require. Once the above has been actioned recheck",
+      "notesOpenTenantChoice": true,
+      "openChoiceSnippet": "ou in cleaning the Property. If time does not permit you to attend to the work required yourself then we can recommend Professional Companies who provide the services you requi",
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "ck to the way it was at the start of the tenancy except for fair wear and tear. TIPS TO OBTAIN A FULL BOND REFUND Refer to the Entry Condition Report provided"
+    },
+    {
+      "domain": "lazogas.com.au",
+      "name": "Lazogas Property QLD",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://www.lazogas.com.au/CMSPages/GetFile.aspx?guid=b98fbc85-c0a2-4c2b-a204-c20a72c17864"
+      ],
+      "sourceKinds": [
+        "pdf"
+      ],
+      "wordCount": 730,
+      "checklistSignalCount": 10,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Carpets to be thoroughly vacuumed and professionally steam cleaned as per your Lease Agreement.",
+      "requiresPestFleaCert": false,
+      "pestFleaSnippet": null,
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "ors and skirting boards to be washed and dust free. 13. All ceiling fans throughout to be cleaned and dust free (if applicable). 14. Air conditioners an"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "throughout to be cleaned and dust free (if applicable). 14. Air conditioners and filters to be cleaned and dust free (if applicable). 15. All lights fittings to be cleaned and free from insec"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "n racks, trays and inserts, oven bottom, roof and walls. 5. Rangehood to be cleaned/de-greased including the filters, ensuring free of grease and oil. Inside components also require cleaning. Spl"
+        },
+        "windowTracks": {
+          "hit": false,
+          "snippet": null
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "t, including wardrobe door mirrors (if applicable). 17. All blinds, curtains and venetians to be cleaned, washed or dry cleaned according to fabri"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "l cooking appliances must be thoroughly cleaned and free of oil stains, grease and dirt. Particular attention to the oven and stove - ensure you go ov"
+        },
+        "binWash": {
+          "hit": true,
+          "snippet": "be removed from outside eaves, awning and ceilings. 29. All garbage bins to be emptied and washed clean. 30. All lawns and gardens must be mowed and edges trimmed 2-3 days before vaca"
+        },
+        "wallSugarSoap": {
+          "hit": true,
+          "snippet": "undry cupboards to be cleaned thoroughly inside and out. 8. Walls - clean off any dirty, scuff marks, fingerprint marks, food splatter marks with sugar soap or similar product. 9."
+        }
+      },
+      "failPointCount": 7,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": true,
+      "preferredCleanerSnippet": "all tenant/s registered with the RTBA. 32. Please note our recommended cleaner is Justin from Monash Cleaning Services 0423 520 523 and Chun from Carefully Cl",
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "same condition or better when the lease commenced. Obvious fair wear and tear is excepted and considered at the end of the lease."
+    },
+    {
+      "domain": "commonsenseproperty.com.au",
+      "name": "Common Sense Property",
+      "segment": "Brisbane Independent PM Agencies",
+      "area": "Greater Brisbane & SEQ",
+      "included": true,
+      "sourceUrls": [
+        "https://commonsenseproperty.com.au/insights/checklists/vacating-checklist/"
+      ],
+      "sourceKinds": [
+        "html"
+      ],
+      "wordCount": 975,
+      "checklistSignalCount": 8,
+      "citesForm14a": false,
+      "form14aSnippet": null,
+      "citesRta": false,
+      "rtaSnippet": null,
+      "citesExitReport": false,
+      "carpetMode": "conditional_pet_or_lease",
+      "carpetMentioned": true,
+      "carpetSnippet": "Arrange professional services early if required, such as carpet cleaning, gardening or pest treatment.",
+      "requiresPestFleaCert": true,
+      "pestFleaSnippet": "he property. Repair any tenant-responsible damage caused by pets. Arrange any flea or pest treatment required under your tenancy agreement or where reasonably nec",
+      "failPoints": {
+        "ceilingFans": {
+          "hit": true,
+          "snippet": "nd drawers inside and out. Remove dust from light fittings, ceiling fans, vents and accessible air-conditioning filters. Ensure all light globes are wor"
+        },
+        "acFilters": {
+          "hit": true,
+          "snippet": "ust from light fittings, ceiling fans, vents and accessible air-conditioning filters. Ensure all light globes are working where replacement is the tenant's responsi"
+        },
+        "rangehoodFilters": {
+          "hit": true,
+          "snippet": "s. Kitchen Leave the kitchen ready Clean the oven, cooktop, rangehood, splashback and surrounding surfaces thoroughly. Clean rangehood filters and remove grease build-up. Clean cupboards, drawers, pantry shelving and benc"
+        },
+        "windowTracks": {
+          "hit": true,
+          "snippet": "ors, door frames, switches and power points. Clean windows, window tracks, sills, glass doors and accessible screens. Clean blinds, curtains and other wi"
+        },
+        "venetianBlinds": {
+          "hit": true,
+          "snippet": "ow tracks, sills, glass doors and accessible screens. Clean blinds, curtains and other window coverings as required. Clean built-in cupboards, war"
+        },
+        "garageOilCobwebs": {
+          "hit": true,
+          "snippet": "ing carpets and mopping hard floors. Remove marks, dust and cobwebs from walls, skirting boards, doors, door frames, switches and power points. Cle"
+        },
+        "binWash": {
+          "hit": false,
+          "snippet": null
+        },
+        "wallSugarSoap": {
+          "hit": false,
+          "snippet": null
+        }
+      },
+      "failPointCount": 6,
+      "discloses3DayRule": false,
+      "threeDaySnippet": null,
+      "mentionsBondForm4": false,
+      "form4Snippet": null,
+      "promotesPreferredCleaner": false,
+      "preferredCleanerSnippet": null,
+      "notesOpenTenantChoice": false,
+      "openChoiceSnippet": null,
+      "requiresUtilitiesOn": false,
+      "utilitiesSnippet": null,
+      "mentionsFairWear": true,
+      "fairWearSnippet": "tion consistent with your tenancy obligations, allowing for fair wear and tear. Completing the items below before returning your keys can help make the final"
+    }
+  ],
+  "excluded": [
+    {
+      "domain": "raywhitemetrowestresidential.com.au",
+      "name": "Ray White MetroWest",
+      "reason": "HTTP 403"
+    },
+    {
+      "domain": "prd.com.au",
+      "name": "PRD Real Estate QLD",
+      "reason": "scanned-image PDF (0w)"
+    },
+    {
+      "domain": "aspley.ljhooker.com.au",
+      "name": "LJ Hooker Aspley & Chermside",
+      "reason": "duplicate of raywhitesunnybank.com.au (88% identical REIQ/franchise template)"
+    }
+  ]
+}

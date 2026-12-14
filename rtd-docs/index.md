@@ -3,9 +3,12 @@
 Open technical reference for Queensland end-of-lease cleaning scopes, realistic 2026 Brisbane AUD pricing bands, and property manager inspection checkpoints across Inner City, Northside, Southside, Western Suburbs, and Bayside.
 
 - Interactive AUD Cost Calculator & A4 PDF Scope: [Bond Clean Brisbane](https://bondcleanbrisbane.com/)
+- 2026 44-Agency PM Exit Study & Form 4 Dispute Letter Builder: [Brisbane PM Exit Inspection Study](https://bondcleanbrisbane.com/brisbane-property-manager-exit-inspection-study-2026/)
+- 2026 72-Cleaner Transparency Study & Quote Red-Flag Auditor: [Brisbane Transparency Study](https://bondcleanbrisbane.com/brisbane-bond-cleaning-transparency-study-2026/)
 - Full 2026 Pricing Tables: [Bond Cleaning Prices Brisbane](https://bondcleanbrisbane.com/bond-cleaning-prices-brisbane/)
 - Printable 37-Point Exit Checklist: [QLD RTA Form 14a Checklist](https://bondcleanbrisbane.com/bond-cleaning-checklist-brisbane/)
 - Open GitHub Pages Dataset: [Brisbane Bond Cleaning Benchmarks](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/)
+- Empirical Studies Summary (Read the Docs): [2026 Brisbane Empirical Studies](brisbane-2026-empirical-studies.md)
 
 ## Core Brisbane Regional Guides
 

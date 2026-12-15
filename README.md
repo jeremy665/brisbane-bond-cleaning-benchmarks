@@ -17,3 +17,15 @@ Open CC-BY-4.0 Queensland tenancy benchmark dataset, 72-company Greater Brisbane
 - OpenAPI 3.1 JSON / Remote MCP / A2A Estimator Spec: https://bondcleanbrisbane.com/openapi.json
 - npm Package #1 (`brisbane-bond-clean-calc`): https://jeremy665.github.io/brisbane-bond-clean-calc/
 - npm Package #2 (`qld-rta-form14a-checklist`): https://jeremy665.github.io/qld-rta-form14a-checklist/
+
+## Live Hosted MCP & A2A Server
+
+Bond Clean Brisbane publishes a public, zero-authentication Streamable HTTP Model Context Protocol (MCP) server and A2A agent endpoint:
+
+- **MCP Endpoint (Streamable HTTP, JSON-RPC 2.0):** `https://bondcleanbrisbane.com/api/v1/mcp`
+- **Authentication:** None required (public read-only estimator)
+- **Available Tool:** `estimate_brisbane_bond_clean` (calculates GST-inclusive 2026 Greater Brisbane AUD bond cleaning pricing bands, cleaner hours, and Queensland RTA Form 14a add-on scopes for carpet steam cleaning, pest flea certificates, ovens, and blinds)
+- **A2A JSON-RPC Endpoint:** `https://bondcleanbrisbane.com/api/v1/a2a`
+- **A2A Agent Card:** https://bondcleanbrisbane.com/.well-known/agent-card.json
+- **OpenAPI 3.1 Specification:** https://bondcleanbrisbane.com/openapi.json
+- **Interactive Web Calculator:** https://bondcleanbrisbane.com/bond-cleaning-prices-brisbane/

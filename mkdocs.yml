@@ -1,6 +1,6 @@
 site_name: Brisbane Bond Cleaning & QLD RTA Form 14a Standards (2026)
 site_url: https://brisbane-bond-cleaning-standards.readthedocs.io/en/latest/
-site_description: Open 2026 benchmarks for Brisbane bond cleaning prices, Queensland RTA Form 14a checklists, and 2026 empirical studies across 42 QLD agencies and 72 cleaners.
+site_description: Open 2026 benchmarks for Brisbane bond cleaning prices, quote red-flag auditing, carpet/pet rules, regional logistics, and empirical studies across 42 QLD agencies and 72 cleaners.
 repo_url: https://github.com/jeremy665/brisbane-bond-cleaning-benchmarks
 docs_dir: rtd-docs
 theme:
@@ -9,6 +9,9 @@ nav:
   - Overview: index.md
   - 2026 PM Exit Study (42 QLD Agencies): brisbane-pm-exit-inspection-study-2026.md
   - 2026 Cleaner Transparency Study (72 Operators): brisbane-bond-cleaning-transparency-study-2026.md
+  - Quote Red-Flag & Hidden-Fee Audit Guide: brisbane-quote-redflag-audit-guide-2026.md
+  - Carpet Steam & Pet Flea Certificate Rules (QLD): brisbane-carpet-steam-pet-flea-rules-qld.md
+  - Brisbane Suburb Corridor Handover Logistics: brisbane-suburb-corridor-handover-logistics.md
   - 2026 Combined Empirical Benchmarks: brisbane-2026-empirical-studies.md
   - 2026 Brisbane Bond Cleaning Prices: brisbane-bond-cleaning-prices-2026.md
   - QLD RTA Form 14a Exit Checklist: qld-rta-form-14a-checklist.md

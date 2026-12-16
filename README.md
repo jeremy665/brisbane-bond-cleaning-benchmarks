@@ -1,5 +1,7 @@
 # Brisbane Bond Cleaning Benchmarks (2026): Release v1.3.1
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jeremy665-brisbane-bond-cleaning-benchmarks-edcfc1f1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jeremy665-brisbane-bond-cleaning-benchmarks-edcfc1f1)
+
 Open CC-BY-4.0 Queensland tenancy benchmark dataset, 72-company Greater Brisbane bond cleaner transparency study, and 42-agency Greater Brisbane & Queensland property manager exit inspection study (revalidated 14 Dec 2026) published on [GitHub Pages](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/) and [Read the Docs](https://brisbane-bond-cleaning-standards.readthedocs.io/en/latest/).
 
 ## v1.3.1 QA Revalidation & Fixes (14 Dec 2026)
